@@ -1,0 +1,3225 @@
+[
+  {
+    "topic_id": 1,
+    "intent_id": "register",
+    "title_ar": "تسجيل مقرر",
+    "title_en": "Register a course",
+    "patterns_ar": [
+      "اسجل مادة",
+      "اسجل مقرر",
+      "تسجيل المقررات",
+      "انزل مادة",
+      "اضيف مادة",
+      "اضافه مقرر",
+      "اضافة مادة",
+      "تسجيل مادة",
+      "تسجيل مقرر",
+      "اضيف ماده",
+      "اسجل مواد",
+      "تسجيل المواد"
+    ],
+    "patterns_en": [
+      "register",
+      "add a course",
+      "register for a course",
+      "course registration",
+      "enroll in a course",
+      "add courses"
+    ],
+    "answer_ar": "في بنر، اختر التسجيل للفصل المطلوب بعد فتح نافذة دفعتك. يمكنك استخدام رقم الشعبة CRN وفق إعلان الخدمات للعام 1448هـ. راجع الجدول ومطابقة الخطة ثم تأكد من نجاح التسجيل.",
+    "answer_en": "In Banner, register for the relevant term when your cohort window opens. The 1448 AH services announcement includes CRN registration. Review your schedule and degree audit and confirm successful enrollment.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_services",
+      "w_registration",
+      "guide"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "drop",
+    "title_ar": "حذف مقرر",
+    "title_en": "Drop a course",
+    "patterns_ar": [
+      "احذف",
+      "حذف مادة",
+      "حذف مقرر",
+      "انسحب من مادة",
+      "اسحب مادة",
+      "الغاء تسجيل"
+    ],
+    "patterns_en": [
+      "drop",
+      "drop a course",
+      "remove course"
+    ],
+    "answer_ar": "احذف المقرر في فترة الحذف والإضافة من بنر. بعد انتهائها استخدم طلب الانسحاب: وفق لائحة الدراسة والاختبارات، قبل النهائية بثلاثة أسابيع، مع بقاء 8 وحدات على الأقل؛ ويرصد W عند الموافقة.",
+    "answer_en": "Drop courses during add/drop in Banner. Later, use course withdrawal: under the study and examination rules, at least three weeks before finals and at least 8 credits remaining; an approved withdrawal is recorded as W.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "17",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "schedule",
+    "title_ar": "الجدول الدراسي",
+    "title_en": "Class schedule",
+    "patterns_ar": [
+      "جدولي",
+      "وين جدولي",
+      "كيف اشوف جدولي",
+      "الجدول الدراسي",
+      "عرض الجدول",
+      "جدول المحاضرات",
+      "اشوف جدولي",
+      "جدول دراسي"
+    ],
+    "patterns_en": [
+      "schedule",
+      "timetable",
+      "class schedule"
+    ],
+    "answer_ar": "في بنر اختر الطالب ← التسجيل ← الجداول الدراسية؛ اختر الفصل المطلوب. ويمكن استخدام خدمة طباعة الجدول عند إتاحتها.",
+    "answer_en": "In Banner, select Student → Registration → Class Schedules, then choose the term. Use Print Class Schedule when available.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_services",
+      "guide",
+      "w15_schedule"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "postpone",
+    "title_ar": "تأجيل الدراسة",
+    "title_en": "Postpone studies",
+    "patterns_ar": [
+      "تاجيل",
+      "اجل الدراسة",
+      "تأجيل فصل",
+      "اوقف الدراسة"
+    ],
+    "patterns_en": [
+      "postpone",
+      "defer semester",
+      "defer studies",
+      "semester leave"
+    ],
+    "answer_ar": "التأجيل وفق لائحة الدراسة والاختبارات: قدم الطلب قبل نهاية الأسبوع الأول بعذر يقبله العميد. الحد فصلان متتاليان أو ثلاثة غير متتالية، مع استثناءات. لا تحسب مدة التأجيل ضمن مدة التخرج.\n\nمسار الطلب: بنر ← الخدمات الإلكترونية ← طلب جديد ← تأجيل فصل.",
+    "answer_en": "Under the study and examination rules, request postponement before the end of week one with an acceptable reason. Normally at most two consecutive or three nonconsecutive terms; exceptions exist. Postponement does not count toward time to graduate.\n\nMenu: Banner → Electronic Services → New Request → Postpone Term.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w15_postpone"
+    ],
+    "reference_detail": "18",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "registration_date",
+    "title_ar": "موعد التسجيل",
+    "title_en": "Registration dates",
+    "patterns_ar": [
+      "متى التسجيل",
+      "متى يفتح التسجيل",
+      "موعد التسجيل",
+      "فترة الحذف والاضافة",
+      "متى الحذف",
+      "متى الاضافة"
+    ],
+    "patterns_en": [
+      "registration date",
+      "registration deadline",
+      "when does registration",
+      "add drop deadline"
+    ],
+    "answer_ar": "التسجيل المبكر للفصل الثاني: 20 ديسمبر 2026 إلى نهاية دوام 7 يناير 2027. معالجة تسجيل الجداول: 14–21 يناير 2027. انتهت فترة معالجة جداول الفصل الأول (23–29 أغسطس 2026). تحقق من موعد دفعتك في بنر.",
+    "answer_en": "Second-semester early registration: 20 Dec 2026 to end of working day 7 Jan 2027. Schedule processing: 14–21 Jan 2027. First-semester schedule processing (23–29 Aug 2026) ended. Check your cohort in Banner.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "grades",
+    "title_ar": "عرض الدرجات",
+    "title_en": "View grades",
+    "patterns_ar": [
+      "درجاتي",
+      "وين درجاتي",
+      "كيف اشوف درجاتي",
+      "الدرجات",
+      "نتيجة الاختبار",
+      "نتائج الاختبار",
+      "اشوف درجتي",
+      "متى تظهر نتائج",
+      "النتائج",
+      "درجات الاختبار"
+    ],
+    "patterns_en": [
+      "grades",
+      "grade results",
+      "marks",
+      "exam results",
+      "final grades",
+      "check my grade"
+    ],
+    "answer_ar": "للاطلاع على المعدل بعد اعتماد النتائج، افتح بنر ثم السجل الأكاديمي؛ هذا المسار ورد في دليل ومضة. درجات الأنشطة أثناء الفصل تُراجع في المقرر على البلاك بورد.",
+    "answer_en": "For GPA after results are approved, open Banner and the academic transcript, a route reported by Wamda. For coursework marks, check the relevant Blackboard course.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_gpa",
+      "w_blackboard"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "exam_schedule",
+    "title_ar": "جدول الاختبارات",
+    "title_en": "Exam timetable",
+    "patterns_ar": [
+      "جدول الاختبارات",
+      "جدول الفاينل",
+      "موعد الاختبار",
+      "متى الاختبار",
+      "قاعة الاختبار",
+      "متى الفاينل",
+      "متى تبدا الاختبارات النهائية"
+    ],
+    "patterns_en": [
+      "exam schedule",
+      "exam timetable",
+      "exam date",
+      "exam room",
+      "when are first semester finals"
+    ],
+    "answer_ar": "تبدأ اختبارات مقررات الإعداد العام في 20 ديسمبر 2026؛ والاختبارات النهائية للفصل الأول من 27 ديسمبر 2026 إلى 7 يناير 2027. هذا التقويم العام وليس جدول مقرراتك الشخصي.",
+    "answer_en": "General preparation exams begin 20 Dec 2026. First-semester final exams run 27 Dec 2026–7 Jan 2027. This is the general calendar, not your personal exam timetable.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "appeal",
+    "title_ar": "الاعتراض على الدرجة",
+    "title_en": "Grade appeal",
+    "patterns_ar": [
+      "اعتراض",
+      "تظلم",
+      "اعترض على درجة",
+      "درجتي غلط",
+      "خطا في الدرجة"
+    ],
+    "patterns_en": [
+      "appeal",
+      "grade appeal",
+      "wrong grade",
+      "grade dispute"
+    ],
+    "answer_ar": "وفق لائحة الدراسة والاختبارات، يمكنك تقديم تظلم على الدرجة النهائية إلى رئيس القسم خلال 15 يومًا من اعتماد النتيجة. اذكر رمز المقرر وسبب الاعتراض وأرفق الأدلة؛ ينظر القسم والكلية في الطلب.",
+    "answer_en": "The study and examination rules allow a final-grade appeal to the department head within 15 days of result approval. Include course code, grounds and supporting evidence; the department and college review it.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "36",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "gpa",
+    "title_ar": "حساب المعدل",
+    "title_en": "Calculate GPA",
+    "patterns_ar": [
+      "معدل",
+      "المعدل",
+      "احسب معدلي",
+      "حساب المعدل",
+      "معدلي",
+      "كيف احسب معدلي من ٤",
+      "كيف احسب معدلي من 4"
+    ],
+    "patterns_en": [
+      "gpa",
+      "calculate gpa",
+      "grade point average",
+      "how do i calculate my gpa out of 4"
+    ],
+    "answer_ar": "المعدل الفصلي = مجموع (وزن التقدير × وحدات المقرر) ÷ مجموع الوحدات المحتسبة. مثال من 4: ثلاث وحدات بتقدير A (3.75) ووحدتان بتقدير B (3.00) تعطي **3.45 من 4**. حاسبة الأدوات تدعم السلمين 4 و5.",
+    "answer_en": "Term GPA = total weighted grade points divided by counted credits. On a 4-point scale, 3 credits of A (3.75) and 2 of B (3.00) yield **3.45/4**. The tools support both scales.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "38 / Appendix 1",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "attendance",
+    "title_ar": "متابعة الغياب",
+    "title_en": "Check attendance",
+    "patterns_ar": [
+      "غيابي",
+      "كم غبت",
+      "نسبة الغياب",
+      "سجل الحضور",
+      "الحضور",
+      "اشوف غيابي"
+    ],
+    "patterns_en": [
+      "attendance",
+      "absence record",
+      "absence percentage",
+      "check absences"
+    ],
+    "answer_ar": "افتح حاسبة الغياب من الأدوات الأكاديمية، وحدد عدد أسابيع الدراسة والمحاضرات الأسبوعية ومدة المحاضرة الفعلية، ثم أدخل عدد غياباتك بعذر مقبول ودون عذر. ستظهر النسب وعدد المحاضرات المتبقية قبل الحرمان. ويمكن تعديل المحاضرات الملغاة غير المعوضة إذا كانت مستبعدة من الإجمالي المعتمد.",
+    "answer_en": "Open the absence calculator in Academic tools. Enter teaching weeks, weekly lectures and actual lecture duration, then enter accepted excused and unexcused missed lectures. See your percentages and remaining lectures before denial. You can adjust for canceled, unreplaced meetings if excluded from the official total.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "14",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "excuse",
+    "title_ar": "تقديم عذر",
+    "title_en": "Submit an excuse",
+    "patterns_ar": [
+      "عذر",
+      "اعذار",
+      "غبت بعذر",
+      "عذر طبي",
+      "تقديم عذر",
+      "تقديم اعذار",
+      "كيف اقدم عذر طبي",
+      "كيف ارفع عذر طبي"
+    ],
+    "patterns_en": [
+      "excuse",
+      "medical excuse",
+      "submit an excuse",
+      "missed class",
+      "how do i submit a medical excuse"
+    ],
+    "answer_ar": "جهّز العذر الطبي الرسمي الذي يغطي تاريخ الغياب، مع اسم المقرر ورمزه والشعبة. أبلغ مدرس المقرر مبكرًا وقدّم العذر عبر قناة استقبال الأعذار التي تعتمدها كليتك، واحتفظ بإثبات الإرسال. تابع تسجيل قبول العذر في سجل الحضور؛ رفع العذر لا يعني قبوله تلقائيًا. إذا لم تظهر خدمة الأعذار إلكترونيًا، اطلب من الكلية قناة التقديم والمهلة المعتمدة.",
+    "answer_en": "Prepare an official medical document covering the absence date, course code and section. Notify the instructor promptly and submit it through your college’s designated channel. Keep proof of submission and follow up on the attendance record; submission does not guarantee approval. If no electronic service is visible, ask the college for the designated channel and deadline.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "denial",
+    "title_ar": "الحرمان من الاختبار",
+    "title_en": "Exam denial",
+    "patterns_ar": [
+      "حرمان",
+      "الحرمان",
+      "محروم من الاختبار",
+      "محروم",
+      "محروق",
+      "حد الغياب",
+      "كم غياب للحرمان",
+      "كم غياب ويجيني dn",
+      "كم غياب ويجيني حرمان",
+      "كم غياب وانحرم",
+      "كم غياب عشان انحرم",
+      "متى يجيني حرمان",
+      "كم نسبة الغياب بعذر",
+      "نسبة الغياب بعذر",
+      "نسبة الغياب بدون عذر",
+      "كم الغياب بدون عذر",
+      "كم غياب بعذر وانحرم",
+      "حد الغياب بعذر",
+      "حد الغياب بدون عذر",
+      "نسبة الحرمان بعذر",
+      "كم غياب بعذر قبل الحرمان",
+      "كم نسبة الغياب دون عذر"
+    ],
+    "patterns_en": [
+      "denial",
+      "denied",
+      "absence limit",
+      "attendance limit",
+      "how much absence before dn",
+      "when do i get dn",
+      "dn absence limit",
+      "excused absence limit",
+      "unexcused absence limit",
+      "excused absence percentage",
+      "maximum excused absences",
+      "combined absence limit"
+    ],
+    "answer_ar": "الإنذار عند بلوغ الغياب دون عذر 20%، والحرمان عند بلوغه 25% أو عند بلوغ إجمالي الغياب بعذر ودون عذر 50%. استخدم حاسبة الغياب لمعرفة المتبقي لكل نوع. القرار الفعلي يعتمد على سجل الحضور والأعذار المقبولة.",
+    "answer_en": "Warning at 20% unexcused absence; denial at 25% unexcused or 50% combined excused and unexcused absence. Use the absence calculator for remaining lectures by type. The actual decision depends on attendance records and accepted excuses.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "Thresholds supplied by project owner 2026-12-03; 25% inclusive and 50% total not independently verified; earlier published rule differs.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "missed_exam",
+    "title_ar": "الغياب عن اختبار",
+    "title_en": "Missed exam",
+    "patterns_ar": [
+      "غبت عن الاختبار",
+      "فاتني الاختبار",
+      "غياب عن اختبار",
+      "اختبار بديل",
+      "اختبار تعويضي"
+    ],
+    "patterns_en": [
+      "missed exam",
+      "makeup exam",
+      "make up exam",
+      "absent from exam"
+    ],
+    "answer_ar": "إذا فاتك النهائي لعذر، قدم طلب اختبار بديل إلكترونيًا للكلية مع المستندات خلال ثلاثة أسابيع من الاختبار وفق لائحة الدراسة والاختبارات. القرار للكلية، وليس القبول تلقائيًا.",
+    "answer_en": "If you miss a final for an excuse, submit an electronic makeup request to your college with evidence within three weeks under the study and examination rules. College approval is required.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "32",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "internship_definition",
+    "title_ar": "ما هو التدريب التعاوني؟",
+    "title_en": "What is cooperative training?",
+    "patterns_ar": [
+      "ماهو التدريب التعاوني",
+      "ماهو التدريب",
+      "ماهو التّدريب التعاوني",
+      "ما هو التدريب",
+      "وش التدريب",
+      "ايش التدريب",
+      "ما هو التدريب التعاوني",
+      "معنى التدريب",
+      "وش يعني التدريب"
+    ],
+    "patterns_en": [
+      "what is cooperative training",
+      "what is an internship",
+      "what is internship",
+      "internship meaning"
+    ],
+    "answer_ar": "التدريب التعاوني تطبيق مهني يربط الدراسة بسوق العمل. وفق سياسة 2025 يكون حضوريًا في الأصل، ويمكن لمجلس الجامعة اعتماد التدريب المدمج أو عن بعد عند الضرورة، ويجب إكمال المقرر قبل التخرج.",
+    "answer_en": "Cooperative training connects academic study with professional practice. Under the 2025 policy it is normally in person; the university council may approve blended or remote delivery when necessary. The course must be completed before graduation.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "training_policy"
+    ],
+    "reference_detail": "Policy Articles 2, 4–5; non-health programs.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "internship_apply",
+    "title_ar": "التقديم للتدريب",
+    "title_en": "Apply for internship",
+    "patterns_ar": [
+      "تسجيل التدريب",
+      "اسجل في التدريب",
+      "اقدم تدريب",
+      "التقديم على التدريب",
+      "جهة تدريب",
+      "وين اتدرب",
+      "كيف اسجل تدريب"
+    ],
+    "patterns_en": [
+      "apply for an internship",
+      "apply for internship",
+      "internship application",
+      "register internship",
+      "training placement"
+    ],
+    "answer_ar": "1. تحقق من أهلية تسجيل مقرر التدريب مع منسق القسم.\n2. جهز سيرة ذاتية وحدد جهات مناسبة لتخصصك.\n3. اطلب خطاب التدريب إن تطلبته الجهة.\n4. احصل على موافقة القسم على الجهة وخطة التدريب قبل المباشرة.\n5. احتفظ بقبول الجهة ومعلومات المشرف.",
+    "answer_en": "1. Confirm eligibility with your department coordinator.\n2. Prepare a CV and shortlist relevant employers.\n3. Request a training letter if required.\n4. Obtain departmental approval before starting.\n5. Keep the acceptance and supervisor information.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "internship_requirements",
+    "title_ar": "شروط ومدة التدريب",
+    "title_en": "Internship requirements",
+    "patterns_ar": [
+      "شروط التدريب",
+      "مدة التدريب",
+      "ساعات التدريب",
+      "كم ساعة تدريب",
+      "كم مدة التدريب",
+      "التدريب كم",
+      "كم ساعة لازم اخلص قبل التدريب",
+      "كم ساعة لازم اجتاز قبل التدريب"
+    ],
+    "patterns_en": [
+      "internship requirements",
+      "training requirements",
+      "internship duration",
+      "training hours",
+      "how long is the internship",
+      "credits required before internship"
+    ],
+    "answer_ar": "تحدد الخطة الدراسية المعتمدة لتخصصك عدد ساعات التدريب التعاوني والساعات المجتازة اللازمة لتسجيله؛ لا يوجد عدد واحد لجميع التخصصات. افتح مطابقة الخطة في بنر، وابحث عن مقرر التدريب ومتطلباته السابقة، ثم تحقق من أهلية التسجيل قبل الاتفاق مع جهة تدريب. سياسة التدريب العامة المنشورة في 2025 تضع سقف وحدات التدريب عند 10% للبكالوريوس و20% للدبلوم؛ هذه نسبة من الوحدات وليست عدد ساعات العمل في الجهة.",
+    "answer_en": "The approved study plan sets cooperative training credits, workplace hours and earned-credit prerequisites; there is no single number for all majors. Open the degree audit in Banner, locate the training course and prerequisites, and verify eligibility before committing to a placement. The 2025 general policy caps training credits at 10% for bachelor programs and 20% for diplomas; these are credit proportions, not workplace hours.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "training_policy",
+      "train"
+    ],
+    "reference_detail": "Policy Articles 3, 6 and 13 (non-health programs); MIS guide p. 8.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "graduation_project",
+    "title_ar": "مشروع التخرج",
+    "title_en": "Graduation project",
+    "patterns_ar": [
+      "مشروع التخرج",
+      "مشروع تخرج",
+      "فكرة مشروع التخرج",
+      "مشروعي"
+    ],
+    "patterns_en": [
+      "graduation project",
+      "senior project",
+      "capstone"
+    ],
+    "answer_ar": "راجع متطلبات مقرر مشروع التخرج في خطتك. اختر مشكلة واضحة، اتفق مع الفريق على النطاق، وجهز مقترحًا يتضمن الهدف والمنهج والأدوات والتقييم. اعرضه على المشرف قبل التنفيذ، وحدد مواعيد متابعة وتسليم وفق تعليمات القسم.",
+    "answer_en": "Review capstone prerequisites. Choose a clear problem, agree on scope, draft a proposal with objectives, method, tools and evaluation, and get supervisor approval before implementation. Set milestones using departmental instructions.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "advisor",
+    "title_ar": "معرفة المرشد والتواصل معه",
+    "title_en": "Find your advisor",
+    "patterns_ar": [
+      "مرشدي",
+      "المرشد الاكاديمي",
+      "مرشد اكاديمي",
+      "مين مرشدي",
+      "كيف اتواصل مع المرشد",
+      "مرشد",
+      "كيف اعرف اسم مرشدي",
+      "مين المرشد حقي"
+    ],
+    "patterns_en": [
+      "academic advisor",
+      "advisor",
+      "adviser",
+      "advising",
+      "who is my academic advisor"
+    ],
+    "answer_ar": "بنر ← الطالب ← معلومات الإرشاد الأكاديمي. إذا لم يظهر اسم المرشد، تواصل مع رئيس القسم.",
+    "answer_en": "Banner → Student → Academic Advising Information. If no advisor appears, contact your department chair.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_advisor"
+    ],
+    "reference_detail": " | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "study_plan",
+    "title_ar": "مراجعة الخطة الدراسية",
+    "title_en": "Review study plan",
+    "patterns_ar": [
+      "خطة دراسية",
+      "الخطة الدراسية",
+      "مطابقة الخطة",
+      "المواد المتبقية",
+      "ساعات التخرج"
+    ],
+    "patterns_en": [
+      "study plan",
+      "remaining credits",
+      "degree audit",
+      "remaining courses"
+    ],
+    "answer_ar": "في بنر ابحث عن خدمة مطابقة الخطة الدراسية، التي وردت ضمن الخدمات المعلنة للعام 1448هـ. قارن المقررات المجتازة والمتبقية قبل اختيار الشعب.",
+    "answer_en": "In Banner, locate the degree-plan audit service announced for 1448 AH. Compare completed and remaining courses before selecting sections.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_services",
+      "guide"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "warning",
+    "title_ar": "الإنذار الأكاديمي",
+    "title_en": "Academic warning",
+    "patterns_ar": [
+      "انذار اكاديمي",
+      "انذار دراسي",
+      "انخفاض المعدل",
+      "معدلي منخفض",
+      "كم معدل الانذار الاكاديمي",
+      "متى يجيني انذار اكاديمي",
+      "حد الانذار الاكاديمي"
+    ],
+    "patterns_en": [
+      "academic warning",
+      "academic probation",
+      "low gpa",
+      "academic warning gpa",
+      "what gpa triggers academic warning"
+    ],
+    "answer_ar": "الإنذار الأكاديمي يكون عند انخفاض المعدل التراكمي عن **1.00 من 4** حسب دليل الإرشاد الجامعي المنشور. لرفع الإنذار، اعمل على رفع المعدل التراكمي إلى الحد المطلوب، ورتب المقررات مع المرشد. قد يؤدي تكرار ثلاثة إنذارات متتالية إلى الفصل الأكاديمي وفق اللائحة، مع إمكان منح فرص إضافية بالموافقة.",
+    "answer_en": "According to the published BU advising guide, academic warning applies when cumulative GPA is below **1.00/4**. Raise your cumulative GPA to the required threshold and plan courses with your advisor. Three consecutive warnings may lead to dismissal under the regulations, with additional opportunities subject to approval.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "bu_advising_warning"
+    ],
+    "reference_detail": "BU advising guide, printed p.22; regulation 1444 AH. No individual standing determination.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "course_choice",
+    "title_ar": "اختيار المقررات",
+    "title_en": "Choose courses",
+    "patterns_ar": [
+      "وش المواد",
+      "اختيار المقررات",
+      "اختار مواد",
+      "اي مواد اسجل",
+      "ارتب المواد"
+    ],
+    "patterns_en": [
+      "choose courses",
+      "which courses",
+      "course selection"
+    ],
+    "answer_ar": "ابدأ بالمتطلبات السابقة والمقررات التي تفتح مواد لاحقة، ثم المقررات الإجبارية المتبقية. تحقق من التعارض والعبء المسموح، واعرض جدولك المقترح على المرشد قبل اعتماده.",
+    "answer_en": "Prioritize prerequisites and courses that unlock later requirements, then remaining required courses. Check timetable clashes and permitted credit load; review the proposed schedule with your advisor.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_date",
+    "title_ar": "موعد نزول المكافأة",
+    "title_en": "Stipend payment date",
+    "patterns_ar": [
+      "متى تنزل",
+      "المكافاة متى تنزل",
+      "متى تنزل المكافاة",
+      "متى المكافاة",
+      "موعد المكافاة",
+      "موعد نزول",
+      "متى تصرف",
+      "متى ينزل",
+      "متى الصرف"
+    ],
+    "patterns_en": [
+      "when is the stipend paid",
+      "when is stipend",
+      "payment date",
+      "when will",
+      "when paid",
+      "when do stipends"
+    ],
+    "answer_ar": "**الموعد المعتاد: يوم 27 من كل شهر ميلادي.** هذا الموعد ورد في دليل ومضة؛ وقد يختلف موعد الإيداع بسبب العطلات أو اعتماد المسير.",
+    "answer_en": "**Usual date: the 27th of each Gregorian month.** Historical Wamda guidance reports this date; holidays or payroll processing may affect the deposit.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "estimate",
+    "reference_ids": [
+      "w_stipend"
+    ],
+    "reference_detail": "Historical volunteer guidance; no binding current BU payment schedule located.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_missing",
+    "title_ar": "تأخر أو عدم نزول المكافأة",
+    "title_en": "Missing stipend",
+    "patterns_ar": [
+      "تاخرت المكافاة",
+      "تأخرت",
+      "المكافاة ما نزلت",
+      "ما نزلت المكافاة",
+      "ما نزلت",
+      "مانزلت",
+      "لم تنزل",
+      "ما وصلت",
+      "تاخر الصرف",
+      "ما نزل لي",
+      "ما استلمت"
+    ],
+    "patterns_en": [
+      "missing stipend",
+      "stipend delayed",
+      "not received",
+      "not paid",
+      "stipend late",
+      "did not receive"
+    ],
+    "answer_ar": "تأكد من إعلان الصرف، وصحة الآيبان وأن الحساب باسمك، وحالتك الأكاديمية. إذا استمرت المشكلة، أرسل من بريدك الجامعي إلى **rd@bu.edu.sa** واذكر الشهر والمشكلة. لا ترسل بيانات البنك لتبيان.",
+    "answer_en": "Check the payment announcement, your own valid IBAN and academic status. If unresolved, email **rd@bu.edu.sa** from your university account with the month and issue. Do not share banking details with Tibyan.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_rewards",
+      "w15_iban"
+    ],
+    "reference_detail": " | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_eligibility",
+    "title_ar": "شروط استحقاق المكافأة",
+    "title_en": "Stipend eligibility",
+    "patterns_ar": [
+      "شروط المكافاة",
+      "استحقاق",
+      "توقف المكافاة",
+      "تنقطع المكافاة",
+      "تنقطع",
+      "متى تتوقف",
+      "هل استحق",
+      "متى تنقطع المكافاة",
+      "متى ترجع المكافاة",
+      "ترجع المكافاة بعد رفع المعدل",
+      "رجوع المكافاة",
+      "استعادة المكافاة",
+      "انقطعت مكافاتي"
+    ],
+    "patterns_en": [
+      "stipend eligibility",
+      "eligible",
+      "eligibility",
+      "stipend stops",
+      "lose stipend",
+      "when does stipend resume",
+      "stipend reinstatement",
+      "stipend after raising gpa"
+    ],
+    "answer_ar": "وفق اللائحة المالية العامة، تصرف المكافأة للطالب السعودي المنتظم غير الموظف ولطالب المنحة الرسمية وفق ضوابطها. من أسباب توقفها: فقدان الاستحقاق، تجاوز مدة الاستحقاق النظامية أو الإنذار الأكاديمي. يوضح دليل الإرشاد المنشور توقفها بعد الإنذار الأول حتى رفع المعدل إلى 1.00 من 4. بعد رفع المعدل واعتماد النتائج، تابع حالة الاستحقاق ومسير الصرف في بنر؛ لا يوجد يوم ثابت موثق لإعادة الإيداع، وقد يعتمد على معالجة المسير.",
+    "answer_en": "Under the general financial rules, regular non-employed Saudi students and official scholarship students receive stipends under applicable conditions. Suspension may follow loss of eligibility, exceeding the applicable entitlement period, or academic warning. The published BU advising guide describes suspension after the first warning until GPA reaches 1.00/4. Once results are approved and your GPA recovers, check eligibility and payroll in Banner; reinstatement has no verified fixed payment date.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "community",
+    "reference_ids": [
+      "finance41",
+      "w_eligibility",
+      "bu_advising_warning"
+    ],
+    "reference_detail": "General Articles 41–42; local suspension guidance is historical.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "iban",
+    "title_ar": "تحديث الآيبان",
+    "title_en": "Update IBAN",
+    "patterns_ar": [
+      "ايبان",
+      "الايبان",
+      "حساب بنكي",
+      "تغيير الحساب البنكي",
+      "تحديث البنك"
+    ],
+    "patterns_en": [
+      "iban",
+      "bank account",
+      "bank details"
+    ],
+    "answer_ar": "أدخل آيبان حساب بنكي باسمك في بنر ← الطالب ← معلومات الحساب البنكي. إذا كان الرقم خاطئًا أو باسم شخص آخر، اطلب إلغاءه من rd@bu.edu.sa باستخدام بريدك الجامعي.",
+    "answer_en": "Add or update an IBAN for your own bank account in Banner → Student → Bank Account Information. For a wrong or third-party IBAN, request cancellation at rd@bu.edu.sa using university email.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_iban",
+      "w15_bank_menu"
+    ],
+    "reference_detail": " | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_amount",
+    "title_ar": "مبلغ المكافأة",
+    "title_en": "Stipend amount",
+    "patterns_ar": [
+      "كم المكافاة",
+      "كم مبلغ",
+      "مبلغ المكافاة",
+      "قيمة المكافاة",
+      "كم مكافاة تخصص ادارة اعمال",
+      "كم مكافاة ادارة الاعمال",
+      "مكافاة طالب ادارة اعمال"
+    ],
+    "patterns_en": [
+      "stipend amount",
+      "how much",
+      "amount of stipend",
+      "business administration stipend"
+    ],
+    "answer_ar": "المكافأة الشهرية الأساسية للتخصصات العلمية 1000 ريال وللنظرية 850 ريال. بعد خصم 10 ريالات لصندوق الطلبة يكون الصافي المعتاد **990 ريالًا للعلمية و840 ريالًا للنظرية**.",
+    "answer_en": "The basic monthly stipend is SAR 1,000 for scientific majors and SAR 850 for theoretical majors. After the SAR 10 student fund deduction, usual net amounts are **SAR 990 for scientific and SAR 840 for theoretical majors**.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "finance41",
+      "fund",
+      "cua_index"
+    ],
+    "reference_detail": "General financial rules, Article 41 and student fund resources; BU-specific current payroll not observed.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "login",
+    "title_ar": "مشكلة الدخول إلى رافد",
+    "title_en": "Learning-system login problem",
+    "patterns_ar": [
+      "ما يفتح",
+      "ما يفتح معي البلاك بورد",
+      "مايفتح",
+      "ما يدخل",
+      "مشكلة الدخول",
+      "نسيت كلمة المرور",
+      "نسيت الرمز",
+      "تسجيل الدخول",
+      "كلمة المرور"
+    ],
+    "patterns_en": [
+      "cannot access",
+      "can t access",
+      "can not access",
+      "login",
+      "password",
+      "sign in",
+      "not working"
+    ],
+    "answer_ar": "افتح البلاك بورد (رافد) من الزر أدناه واستخدم بيانات حسابك الجامعي المستخدمة في بنر، وفق إرشادات المستجدين لعام 1448هـ. إذا تعذر الدخول، جرّب متصفحًا آخر أو الاستعادة الرسمية. لا ترسل كلمة مرورك إلى تبيان.",
+    "answer_en": "Open Blackboard (Rafid) below and use the university credentials used for Banner, as described in the 1448 AH newcomer guidance. If login fails, try another browser or official account recovery. Never send your password to Tibyan.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_blackboard"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "assignment",
+    "title_ar": "تسليم الواجب",
+    "title_en": "Submit assignment",
+    "patterns_ar": [
+      "واجب",
+      "الواجب",
+      "تسليم واجب",
+      "ارفع الواجب",
+      "رفع ملف",
+      "واجبات"
+    ],
+    "patterns_en": [
+      "assignment",
+      "assignments",
+      "submit homework",
+      "upload homework"
+    ],
+    "answer_ar": "افتح المقرر في رافد/نظام التعلم، ثم نشاط الواجب. اقرأ المتطلبات والمهلة، ارفع الملف بالصيغة المطلوبة واضغط التسليم، ثم تحقق من ظهور تأكيد التسليم. إذا فشل الرفع احتفظ بصورة الخطأ وأبلغ المدرس قبل الموعد.",
+    "answer_en": "Open the course in the learning system and the assignment activity. Read requirements and deadline, upload the required format, submit, then verify confirmation. If upload fails, save the error and inform the instructor before the deadline.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "virtual_class",
+    "title_ar": "المحاضرات الافتراضية",
+    "title_en": "Virtual class",
+    "patterns_ar": [
+      "محاضرة افتراضية",
+      "محاضرة اونلاين",
+      "المحاضرة عن بعد",
+      "فصل افتراضي"
+    ],
+    "patterns_en": [
+      "virtual class",
+      "online class",
+      "online lecture"
+    ],
+    "answer_ar": "افتح المقرر ثم رابط المحاضرة أو الفصل الافتراضي الذي حدده المدرس. ادخل مبكرًا واختبر الصوت والاتصال. إذا لم يظهر الرابط، راجع إعلانات المقرر وتواصل مع المدرس.",
+    "answer_en": "Open the course and the instructor’s virtual-class link. Join early and test sound and connection. If missing, check course announcements and contact the instructor.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "missing_course",
+    "title_ar": "المقرر غير ظاهر في رافد",
+    "title_en": "Missing course in LMS",
+    "patterns_ar": [
+      "المقرر ما يظهر",
+      "المادة ما تظهر",
+      "مادة مو موجودة",
+      "المقرر غير ظاهر",
+      "المقرر مو موجود",
+      "مادة ما تظهر"
+    ],
+    "patterns_en": [
+      "course missing",
+      "course not showing",
+      "missing course",
+      "course not visible"
+    ],
+    "answer_ar": "تأكد أولًا من ظهور المقرر في جدولك الأكاديمي للفصل الحالي. إذا لم يظهر هناك تواصل مع التسجيل. إذا ظهر في الجدول فقط، اسأل المدرس عن إتاحة المقرر في نظام التعلم ثم تواصل مع الدعم الفني برمز المقرر والشعبة.",
+    "answer_en": "First verify that the course appears in your current academic schedule. If not, contact registration. If it appears only in the schedule, ask your instructor about course availability, then contact technical support with course and section codes.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "transcript",
+    "title_ar": "استخراج السجل الأكاديمي",
+    "title_en": "Request transcript",
+    "patterns_ar": [
+      "سجل اكاديمي",
+      "السجل الاكاديمي",
+      "كشف الدرجات",
+      "السجل الدراسي",
+      "كيف اطلع سجلي الاكاديمي",
+      "سجلي الاكاديمي",
+      "كيف استخرج السجل الاكاديمي الرسمي"
+    ],
+    "patterns_en": [
+      "transcript",
+      "academic transcript",
+      "academic record",
+      "how do i get my academic transcript",
+      "get my official transcript"
+    ],
+    "answer_ar": "افتح بنر واختر السجل الأكاديمي للاطلاع على المقررات والدرجات والمعدل. إذا كنت تحتاج نسخة رسمية للتقديم، ابحث عن إصدار أو طباعة السجل المعتمد ضمن الخدمات الأكاديمية، واحفظ النسخة كما صدرت. عند عدم وجود خيار إصدار معتمد، اطلبه من القبول والتسجيل؛ نسخة عرض الدرجات ليست بالضرورة وثيقة معتمدة.",
+    "answer_en": "Open Banner and select the academic record to view courses, grades and GPA. For applications, look for an official transcript issue/print service under academic services and save the document as issued. If certified issuance is unavailable, request it from Admissions and Registration; a grade-view copy is not necessarily certified.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "enrollment_letter",
+    "title_ar": "إفادة تعريف طالب",
+    "title_en": "Enrollment letter",
+    "patterns_ar": [
+      "افادة",
+      "تعريف طالب",
+      "اثبات قيد",
+      "اني طالب",
+      "مشهد طالب",
+      "كيف اطلع تعريف طالب",
+      "كيف اطلع افادة انتظام"
+    ],
+    "patterns_en": [
+      "enrollment letter",
+      "enrolment letter",
+      "proof of enrollment",
+      "student letter",
+      "how do i get proof of enrollment"
+    ],
+    "answer_ar": "لإثبات أنك طالب منتظم، افتح بنر ثم ابحث ضمن الخدمات الطلابية أو التقارير عن إفادة انتظام أو تعريف طالب. اختر اللغة والجهة إذا طلبها النظام، ثم نزّل الإفادة. إذا كانت الجهة تطلب ختمًا أو تحققًا إلكترونيًا ولم يظهر الخيار، اطلب النسخة المعتمدة من القبول والتسجيل.",
+    "answer_en": "To prove enrollment, open Banner and look for enrollment confirmation/student letters under student services or reports. Choose language and recipient if requested, then download the document. If the recipient requires a stamp or electronic verification not available online, request the certified version from Admissions and Registration.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "certificate",
+    "title_ar": "وثيقة التخرج",
+    "title_en": "Graduation certificate",
+    "patterns_ar": [
+      "وثيقة التخرج",
+      "شهادة التخرج",
+      "وثيقتي",
+      "اخلاء طرف",
+      "اخلاء الطرف",
+      "كيف اطلع وثيقة التخرج",
+      "كيف استخرج وثيقة التخرج"
+    ],
+    "patterns_en": [
+      "graduation certificate",
+      "degree certificate",
+      "clearance",
+      "diploma certificate",
+      "how do i get my graduation certificate"
+    ],
+    "answer_ar": "بعد اجتياز متطلبات التخرج واعتماد حالة التخرج، افتح الخدمات الأكاديمية وتحقق من حالة إخلاء الطرف وإصدار وثيقة التخرج. أكمل أي التزام ظاهر، ثم نزّل الوثيقة عند إتاحتها. إذا لم تظهر بعد الاعتماد، تابع حالة إصدارها لدى القبول والتسجيل. لا تعتمد موعد إصدار ثابتًا لكل دفعة.",
+    "answer_en": "After completing graduation requirements and having graduation status approved, check clearance and degree-document issuance in academic services. Resolve any listed obligations and download the certificate when available. If it is not available after approval, follow up with Admissions and Registration. Issuance dates vary by cohort.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "document_language",
+    "title_ar": "وثيقة باللغة الإنجليزية",
+    "title_en": "English document",
+    "patterns_ar": [
+      "سجل بالانجليزي",
+      "افادة بالانجليزي",
+      "وثيقة بالانجليزي",
+      "ترجمة الوثيقة"
+    ],
+    "patterns_en": [
+      "english transcript",
+      "english certificate",
+      "english document",
+      "translate transcript"
+    ],
+    "answer_ar": "حدد نوع الوثيقة المطلوبة، ثم تحقق من خيار اللغة الإنجليزية في خدمة الإصدار. إذا لم يتوفر، اطلب نسخة رسمية باللغة الإنجليزية من القبول والتسجيل بدل الاعتماد على ترجمة غير معتمدة.",
+    "answer_en": "Specify the document type and check for English in the issuance service. If unavailable, request an official English copy from registration rather than relying on an uncertified translation.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "credit_load",
+    "title_ar": "الحد الأعلى والأدنى للساعات",
+    "title_en": "Credit load limits",
+    "patterns_ar": [
+      "كم ساعه اقدر اسجل",
+      "الحد الاعلى للساعات",
+      "الحد الادنى للساعات",
+      "عدد ساعات التسجيل",
+      "كم ساعة اقدر انزل",
+      "كم ساعة اقدر انزلها",
+      "كم ساعة انزل الترم"
+    ],
+    "patterns_en": [
+      "maximum credit load",
+      "minimum credit load",
+      "registration credit limit",
+      "how many credits can i register"
+    ],
+    "answer_ar": "العبء المعتاد 12 إلى 20 وحدة وفق القاعدة التنفيذية للمادة 13، ويستثني العميد عند الضرورة؛ وقد يسمح بأقل عند تعذر إكمال العبء.",
+    "answer_en": "The published executive rule sets 12–20 credits normally, with dean exceptions and limited-load cases.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "13",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "withdraw_course",
+    "title_ar": "الانسحاب من مقرر",
+    "title_en": "Course withdrawal",
+    "patterns_ar": [
+      "انسحاب من مقرر",
+      "انسحب من ماده",
+      "اعتذر عن مقرر",
+      "كم ساعة تبقى بعد الاعتذار عن مقرر",
+      "اقل ساعات بعد الاعتذار عن مادة"
+    ],
+    "patterns_en": [
+      "withdraw from a course",
+      "course withdrawal",
+      "minimum credits after course withdrawal"
+    ],
+    "answer_ar": "وفق لائحة الدراسة والاختبارات، يُقدم طلب الاعتذار عن مقرر قبل النهائية بثلاثة أسابيع مع بقاء 8 وحدات على الأقل، ولا يكرر للمقرر نفسه إلا باستثناء. للتقديم: بنر ← الخدمات الإلكترونية ← تقديم طلب جديد ← الاعتذار عن مقرر. يحدد التقويم آخر موعد (5 ديسمبر 2026 للفصل الأول و6 مايو 2027 للثاني). إذا منعك النظام بسبب العبء، لا تحذف المقرر قبل معالجة الطلب مع الكلية.",
+    "answer_en": "Under the study and examination regulations, apply at least three weeks before finals and retain at least 8 credits; repeated withdrawal from the same course needs an exception. Banner → Electronic Services → New Request → Course Withdrawal. Calendar deadlines are 5 December 2026 for semester one and 6 May 2027 for semester two. If the system blocks the request due to credit load, resolve it with the college before dropping the course.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w15_withdraw",
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "17 | V15: Wamda public guidance; archived menu names may change.; 1448 calendar PDF pp.1–2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "withdraw_term",
+    "title_ar": "الاعتذار عن فصل",
+    "title_en": "Term withdrawal",
+    "patterns_ar": [
+      "اعتذار عن فصل",
+      "اعتذر عن الترم",
+      "انسحاب من الفصل"
+    ],
+    "patterns_en": [
+      "withdraw from semester",
+      "term withdrawal"
+    ],
+    "answer_ar": "الاعتذار عن فصل قائم يحسب ضمن مدة التخرج؛ الطلب قبل النهائية بثلاثة أسابيع على الأقل بعذر مقبول وفق لائحة الدراسة والاختبارات.\n\nمسار الطلب المنشور: بنر ← الخدمات الإلكترونية ← تقديم طلب جديد ← الاعتذار عن فصل.",
+    "answer_en": "Term withdrawal counts toward study duration; apply at least three weeks before finals with an accepted reason under the study and examination rules.\n\nPublished menu: Banner → Electronic Services → New Request → Term Withdrawal.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w15_withdraw"
+    ],
+    "reference_detail": "16 | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "prerequisite",
+    "title_ar": "المتطلب السابق",
+    "title_en": "Course prerequisite",
+    "patterns_ar": [
+      "متطلب سابق",
+      "الماده لها متطلب",
+      "متطلب المقرر"
+    ],
+    "patterns_en": [
+      "course prerequisite",
+      "prerequisite error"
+    ],
+    "answer_ar": "المتطلب السابق مقرر يجب اجتيازه وفق الخطة قبل تسجيل مقرر آخر. افحص الخطة قبل طلب استثناء؛ فتح الشعبة لا يلغي المتطلب.",
+    "answer_en": "A prerequisite is a course required by the study plan before another course. Check your plan before requesting an exception.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [
+      "w15_restrictions"
+    ],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "full_section",
+    "title_ar": "الشعبة ممتلئة",
+    "title_en": "Full section",
+    "patterns_ar": [
+      "الشعبه ممتليه",
+      "الشعبه ممتلئه",
+      "الشعبه فل",
+      "مافي مقاعد"
+    ],
+    "patterns_en": [
+      "section is full",
+      "no available seats"
+    ],
+    "answer_ar": "جرّب شعبة أخرى بلا تعارض، أو تابع المقاعد خلال التسجيل. جهز رمز المقرر والشعبة إذا طلبت مساعدة التسجيل؛ لا يوجد ضمان لفتح مقعد.",
+    "answer_en": "Try another conflict-free section or monitor seats during registration. Have course and section codes ready; a seat is not guaranteed.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "schedule_conflict",
+    "title_ar": "تعارض الجدول",
+    "title_en": "Schedule conflict",
+    "patterns_ar": [
+      "تعارض الجدول",
+      "تعارض المحاضرات",
+      "تعارض شعب"
+    ],
+    "patterns_en": [
+      "schedule conflict",
+      "timetable clash"
+    ],
+    "answer_ar": "قارن بداية ونهاية كل محاضرة، ثم بدّل الشعبة المتعارضة. لا تحذف مقررًا مطلوبًا قبل التأكد من البديل والعبء.",
+    "answer_en": "Compare class start/end times and change the conflicting section. Confirm the alternative and load before dropping a required course.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "grade_scale",
+    "title_ar": "سلم التقديرات",
+    "title_en": "Grade scale",
+    "patterns_ar": [
+      "سلم التقديرات",
+      "كم نقاط التقدير",
+      "درجات الحروف"
+    ],
+    "patterns_en": [
+      "grade scale",
+      "letter grade points"
+    ],
+    "answer_ar": "سلم 4 وفق الملحق 1: A+ = 4، A = 3.75، B+ = 3.5، B = 3، C+ = 2.5، C = 2، D+ = 1.5، D = 1، F وDN = 0. في سلم 5 تضاف نقطة لكل وزن.",
+    "answer_en": "Appendix 1, 4-point scale: A+ = 4, A = 3.75, B+ = 3.5, B = 3, C+ = 2.5, C = 2, D+ = 1.5, D = 1, F and DN = 0. Add one point to each weight on the 5-point scale.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "Appendix 1",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "pass_mark",
+    "title_ar": "درجة النجاح",
+    "title_en": "Passing mark",
+    "patterns_ar": [
+      "كم درجه النجاح",
+      "درجه النجاح",
+      "كم انجح في الماده"
+    ],
+    "patterns_en": [
+      "passing mark",
+      "minimum passing grade"
+    ],
+    "answer_ar": "السلم المنشور في ملحق لائحة الدراسة والاختبارات يبدأ تقدير D عند 60/100؛ ما دونها F. قد تكون لبعض المقررات شروط اجتياز إضافية؛ تحقق من توصيف المقرر.",
+    "answer_en": "The published grading appendix assigns D from 60/100 and F below 60. Some courses may impose extra passing requirements; check the course specification.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "Appendix 1",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "honors",
+    "title_ar": "مراتب الشرف",
+    "title_en": "Honors eligibility",
+    "patterns_ar": [
+      "مرتبه الشرف",
+      "مراتب الشرف",
+      "شرف اولى",
+      "شرف ثانيه"
+    ],
+    "patterns_en": [
+      "honors eligibility",
+      "first class honors",
+      "second class honors"
+    ],
+    "answer_ar": "مرتبة الشرف الأولى: **3.75–4.00**؛ الثانية: **3.25 إلى أقل من 3.75** على سلم 4 (4.75–5 و4.25 إلى أقل من 4.75 على سلم 5). يشترط عدم الرسوب في أي مقرر، والتخرج خلال متوسط الحدين الأدنى والأقصى لمدة البقاء، ودراسة 60% على الأقل من متطلبات التخرج في الجامعة.",
+    "answer_en": "First honors: **3.75–4.00**; second honors: **3.25 to below 3.75** on the 4-point scale (4.75–5 and 4.25 to below 4.75 on the 5-point scale). Conditions include no failed courses, completion within the average of the minimum and maximum permitted study durations, and at least 60% of graduation requirements studied at BU.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "39",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "graduation_grade",
+    "title_ar": "التقدير العام عند التخرج",
+    "title_en": "Graduation GPA classification",
+    "patterns_ar": [
+      "التقدير العام",
+      "معدل ممتاز",
+      "معدل جيد جدا"
+    ],
+    "patterns_en": [
+      "graduation classification",
+      "excellent gpa threshold"
+    ],
+    "answer_ar": "التقدير عند التخرج من 4: ممتاز 3.50 فأعلى، جيد جدًا 2.75 إلى أقل من 3.50، جيد 1.75 إلى أقل من 2.75، مقبول 1.00 إلى أقل من 1.75. ومن 5 تبدأ الحدود عند 4.50 و3.75 و2.75 و2.00 على الترتيب.",
+    "answer_en": "Graduation ratings out of 4: Excellent ≥3.50; Very Good 2.75 to below 3.50; Good 1.75 to below 2.75; Pass 1.00 to below 1.75. On the 5-point scale the respective lower limits are 4.50, 3.75, 2.75 and 2.00.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "37",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "incomplete_grade",
+    "title_ar": "تقدير غير مكتمل IC",
+    "title_en": "Incomplete grade",
+    "patterns_ar": [
+      "تقدير غير مكتمل",
+      "رمز ic",
+      "درجه غير مكتمله"
+    ],
+    "patterns_en": [
+      "incomplete grade",
+      "ic grade"
+    ],
+    "answer_ar": "IC لا يدخل المعدل حتى استكمال المقرر. وفق المادة 33، إن انتهت المدة دون استكمال يستبدل بـ F ويحسب في المعدل.",
+    "answer_en": "IC is excluded until completion. Under Article 33, failure to complete within the permitted period converts it to F and it counts toward GPA.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "33",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "exam_conflict",
+    "title_ar": "تعارض الاختبارات",
+    "title_en": "Exam conflict",
+    "patterns_ar": [
+      "تعارض الاختبارات",
+      "اختبارين بنفس الوقت"
+    ],
+    "patterns_en": [
+      "exam conflict",
+      "two exams at same time"
+    ],
+    "answer_ar": "احتفظ بجدولي الاختبار مع رموز المقررات والشعب، وأبلغ الكلية فورًا. لا تفترض وجود اختبار بديل قبل موافقة رسمية.",
+    "answer_en": "Keep both schedules with course and section IDs and notify your college promptly. Do not assume an alternative exam is approved.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "absence_warning",
+    "title_ar": "إنذار الغياب",
+    "title_en": "Absence warning",
+    "patterns_ar": [
+      "انذار الغياب",
+      "تنبيه الغياب",
+      "متى انذار الغياب"
+    ],
+    "patterns_en": [
+      "absence warning",
+      "attendance warning threshold"
+    ],
+    "answer_ar": "وفق المادة 14 من لائحة الدراسة والاختبارات، يوجه الأستاذ إنذارًا عند بلوغ الغياب دون عذر 20% من ساعات المقرر.",
+    "answer_en": "Under Article 14 of the study and examination rules, an instructor issues a warning at 20% unexcused absence.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "14",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "lift_denial",
+    "title_ar": "رفع الحرمان",
+    "title_en": "Lift exam denial",
+    "patterns_ar": [
+      "رفع الحرمان",
+      "الغاء الحرمان",
+      "فك الحرمان"
+    ],
+    "patterns_en": [
+      "lift exam denial",
+      "remove denial"
+    ],
+    "answer_ar": "قدّم العذر لرئيس القسم في الأسبوع الأول من إعلان الحرمان، ثم تعرض الأعذار على الكلية. رفع الحرمان ليس تلقائيًا؛ يعتمد على قبول العذر وقرار الجهة المختصة.",
+    "answer_en": "Submit evidence to the department head in the first week after denial is announced, for college review. Lifting denial is not automatic; it depends on accepted evidence and the authorized decision.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "15; procedural guidance only, not the V21 thresholds",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "absence_calculation",
+    "title_ar": "حساب ساعات الغياب",
+    "title_en": "Calculate absence",
+    "patterns_ar": [
+      "احسب غيابي",
+      "حاسبه الغياب",
+      "حساب ساعات الغياب"
+    ],
+    "patterns_en": [
+      "calculate my absence",
+      "absence calculator"
+    ],
+    "answer_ar": "افتح حاسبة الغياب من الأدوات الأكاديمية، وحدد عدد أسابيع الدراسة والمحاضرات الأسبوعية ومدة المحاضرة الفعلية، ثم أدخل عدد غياباتك بعذر مقبول ودون عذر. ستظهر النسب وعدد المحاضرات المتبقية قبل الحرمان. ويمكن تعديل المحاضرات الملغاة غير المعوضة إذا كانت مستبعدة من الإجمالي المعتمد.",
+    "answer_en": "Open the absence calculator in Academic tools. Enter teaching weeks, weekly lectures and actual lecture duration, then enter accepted excused and unexcused missed lectures. See your percentages and remaining lectures before denial. You can adjust for canceled, unreplaced meetings if excluded from the official total.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "14",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 3,
+    "intent_id": "absence_record_error",
+    "title_ar": "خطأ في رصد الغياب",
+    "title_en": "Attendance record error",
+    "patterns_ar": [
+      "غياب غلط",
+      "حسبني غايب وانا حاضر",
+      "خطا في الغياب"
+    ],
+    "patterns_en": [
+      "incorrect attendance",
+      "wrong absence record"
+    ],
+    "answer_ar": "حدد تاريخ المحاضرة والشعبة، واجمع ما يثبت الحضور، واطلب مراجعة السجل من المدرس مبكرًا. احتفظ بالمراسلة.",
+    "answer_en": "Identify date and section, collect attendance evidence, and ask the instructor to review the record promptly. Keep correspondence.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "training_report",
+    "title_ar": "تقرير التدريب",
+    "title_en": "Internship report",
+    "patterns_ar": [
+      "تقرير التدريب",
+      "تقارير التدريب",
+      "كتابه تقرير التدريب"
+    ],
+    "patterns_en": [
+      "internship report",
+      "training report"
+    ],
+    "answer_ar": "اكتب جهة التدريب والمهام والمهارات والأدلة والنتائج، دون بيانات سرية. استخدم نموذج القسم المعتمد؛ دليل نظم المعلومات الإدارية يطلب تقريرًا ختاميًا.",
+    "answer_en": "Record placement, tasks, skills, evidence and outcomes without confidential data. Use your department template; the MIS guide requires a final report.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [
+      "train"
+    ],
+    "reference_detail": "MIS only / p. 8",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "training_supervisor",
+    "title_ar": "مشرف التدريب",
+    "title_en": "Training supervisor",
+    "patterns_ar": [
+      "مشرف التدريب",
+      "المشرف الميداني"
+    ],
+    "patterns_en": [
+      "internship supervisor",
+      "field supervisor"
+    ],
+    "answer_ar": "يعين القسم مشرفي التدريب الأكاديميين، ويتابع المشرف الطالب ويقيّمه من خلال التقارير الدورية والزيارات والاجتماعات وإقرار الإجراءات الأكاديمية. اتفق مع المشرف وجهة التدريب على خطة المهام والتواصل.",
+    "answer_en": "The academic department assigns supervisors. The academic supervisor monitors and assesses the student through periodic reports, visits, meetings and academic approvals. Agree on tasks and communication with the supervisor and placement.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "training_policy"
+    ],
+    "reference_detail": "Policy Articles 10–11.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "training_letter",
+    "title_ar": "خطاب التدريب",
+    "title_en": "Training letter",
+    "patterns_ar": [
+      "خطاب التدريب",
+      "خطاب توجيه تدريب"
+    ],
+    "patterns_en": [
+      "training letter",
+      "internship letter"
+    ],
+    "answer_ar": "جهز اسم الجهة وبيانات التواصل والفترة المطلوبة، ثم اطلب خطاب التوجيه من منسق التدريب. دليل نظم المعلومات الإدارية ينص على تزويد الطالب بخطاب الموافقة.",
+    "answer_en": "Prepare employer name, contact and dates, then request a placement letter from your coordinator. The MIS guide describes providing an approval letter.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [
+      "train"
+    ],
+    "reference_detail": "MIS example / p. 8",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "training_cs",
+    "title_ar": "ساعات تدريب علوم الحاسب",
+    "title_en": "Computer Science training hours",
+    "patterns_ar": [
+      "تدريب علوم الحاسب",
+      "ساعات تدريب الحاسب",
+      "مدة تدريب علوم الحاسب",
+      "كم ساعة تدريب علوم الحاسب",
+      "شروط تدريب علوم الحاسب"
+    ],
+    "patterns_en": [
+      "computer science internship hours",
+      "cs internship duration"
+    ],
+    "answer_ar": "تحدد الخطة الدراسية المعتمدة لعلوم الحاسب عدد ساعات التدريب التعاوني والساعات المجتازة اللازمة لتسجيله؛ لا يوجد عدد واحد لجميع التخصصات. افتح مطابقة الخطة في بنر، وابحث عن مقرر التدريب ومتطلباته السابقة، ثم تحقق من أهلية التسجيل قبل الاتفاق مع جهة تدريب. سياسة التدريب العامة المنشورة في 2025 تضع سقف وحدات التدريب عند 10% للبكالوريوس و20% للدبلوم؛ هذه نسبة من الوحدات وليست عدد ساعات العمل في الجهة.",
+    "answer_en": "The approved CS study plan sets cooperative training credits, workplace hours and earned-credit prerequisites; there is no single number for all majors. Open the degree audit in Banner, locate the training course and prerequisites, and verify eligibility before committing to a placement. The 2025 general policy caps training credits at 10% for bachelor programs and 20% for diplomas; these are credit proportions, not workplace hours.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "training_policy"
+    ],
+    "reference_detail": "Policy Articles 3 and 13; the approved CS plan sets program-specific prerequisites; no verified CS hour figure.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 4,
+    "intent_id": "graduation_requirements",
+    "title_ar": "شروط التخرج",
+    "title_en": "Graduation requirements",
+    "patterns_ar": [
+      "شروط التخرج",
+      "متطلبات التخرج",
+      "متى اتخرج"
+    ],
+    "patterns_en": [
+      "graduation requirements",
+      "degree completion requirements"
+    ],
+    "answer_ar": "تتخرج بعد اجتياز متطلبات الخطة الدراسية، وبمعدل لا يقل عن تقدير مقبول (1.00 من 4 أو 2.00 من 5). استخدم مطابقة الخطة في بنر لعرض المقررات المتبقية.",
+    "answer_en": "Graduate after completing the approved study plan and achieving at least Pass (1.00/4 or 2.00/5). Use Banner degree audit to identify remaining requirements.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w_services"
+    ],
+    "reference_detail": "Articles 37, 41; degree audit announcement.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "external_transfer",
+    "title_ar": "التحويل الخارجي",
+    "title_en": "External transfer",
+    "patterns_ar": [
+      "تحويل خارجي",
+      "تحويل من جامعه",
+      "انقل من جامعه"
+    ],
+    "patterns_en": [
+      "external transfer",
+      "transfer from another university"
+    ],
+    "answer_ar": "يشترط أن تكون مقيدًا بجامعة حكومية ومنتظمًا وغير مفصول أو مطوي القيد، وأن تتقدم لتخصص مناظر، ولديك معدل تراكمي و24 ساعة مكتسبة على الأقل. دليل دورة 1448هـ يقصر التحويل الخارجي على عامين دراسيين فقط، ويشترط دراسة 60% على الأقل من الخطة في جامعة الباحة بعد القبول. التقديم عبر الرابط المعلن للتحويل الخارجي: مستخدم جديد، تعبئة البيانات، تنفيذ الطلب. راجع بقية الشروط ص5.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Applicants must be enrolled at a public university, in regular study and not dismissed or deregistered, apply to a corresponding major, and have a GPA and at least 24 earned credits. The 1448 AH cycle limits external transfers to two academic years and requires at least 60% of the plan to be studied at BU after acceptance. Use the announced external transfer portal: new user, fill fields, submit. See p.5 for remaining conditions.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 5, 17",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "internal_transfer",
+    "title_ar": "التحويل الداخلي",
+    "title_en": "Internal transfer",
+    "patterns_ar": [
+      "تحويل داخلي",
+      "تغيير التخصص",
+      "احول تخصص"
+    ],
+    "patterns_en": [
+      "internal transfer",
+      "change major"
+    ],
+    "answer_ar": "دليل 1448هـ يشترط معدلًا تراكميًا و24 ساعة مكتسبة على الأقل. اقتصر التقديم في دورة يوليو 2026 على دفعتي 446 و447 للبكالوريوس و447 للدبلوم المتوسط. للطالب فرصتا تحويل داخلي خلال المرحلة الجامعية. للتحويل إلى تخصص علمي يشترط مسار ثانوي علمي، ولا يمكن التحويل من الدبلوم للبكالوريوس. التقديم من بوابة جامعتي ← الخدمات الإلكترونية ← تقديم طلب جديد ← التحويل الداخلي ← اختيار الرغبة وتنفيذ الطلب.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "The guide requires a cumulative GPA and at least 24 earned credits. The July 2026 cycle was limited to bachelor cohorts 446/447 and intermediate diploma cohort 447. Two internal transfer opportunities are allowed during university study. Scientific destinations require a scientific secondary-school track; diploma-to-bachelor transfer is not allowed. Apply in myBU → e-services → new request → internal transfer → preference → submit.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 5, 16",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "readmission",
+    "title_ar": "إعادة القيد",
+    "title_en": "Readmission",
+    "patterns_ar": [
+      "اعاده القيد",
+      "مطوي قيدي",
+      "ارجع بعد طي القيد"
+    ],
+    "patterns_en": [
+      "readmission after withdrawal",
+      "reenrollment request"
+    ],
+    "answer_ar": "وفق لائحة الدراسة والاختبارات، طلب إعادة القيد للمطوي قيده يقدم للكلية قبل الفصل المطلوب خلال أربعة فصول عادةً، والبرنامج قائم، ويخضع للموافقة والاستثناءات.\n\nمسار الخدمة في شرح ومضة: بنر ← الخدمات الإلكترونية ← طلب إعادة القيد.",
+    "answer_en": "Under the study and examination rules, apply to your college before the desired term, normally within four terms of disenrollment and while the program exists. Approval and exceptions apply.\n\nWamda menu: Banner → Electronic Services → Readmission Request.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w15_readmission"
+    ],
+    "reference_detail": "19 | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "study_interruption",
+    "title_ar": "الانقطاع عن الدراسة",
+    "title_en": "Study interruption",
+    "patterns_ar": [
+      "انقطاع عن الدراسه",
+      "طي القيد بسبب الغياب"
+    ],
+    "patterns_en": [
+      "study interruption",
+      "disenrollment for absence"
+    ],
+    "answer_ar": "لائحة الدراسة والاختبارات تنص على طي القيد عند الانقطاع دون عذر مقبول لأكثر من أربعة أسابيع متتالية في فصل واحد. قدم عذرك ولا تتوقف عن الدراسة دون اعتماد.",
+    "answer_en": "The study and examination rules provide for disenrollment after more than four consecutive weeks of unexcused interruption in a term. Submit evidence and do not stop attending without approval.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg"
+    ],
+    "reference_detail": "19",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "extra_chance",
+    "title_ar": "فرصة أكاديمية إضافية",
+    "title_en": "Additional academic opportunity",
+    "patterns_ar": [
+      "فرصه اضافيه",
+      "فرصه رابعه",
+      "فرصه خامسه"
+    ],
+    "patterns_en": [
+      "additional academic chance",
+      "fourth academic opportunity"
+    ],
+    "answer_ar": "بعد الإنذارات قد تمنح فرصة إضافية بموافقة الجهات المختصة وفق المادة 22. قدم الطلب للكلية عند فتحه وأرفق خطة رفع المعدل؛ لا يضمن التقديم الموافقة.\n\nمسار الخدمة في شرح ومضة: بنر ← الخدمات الإلكترونية ← طلب فرصة إضافية.",
+    "answer_en": "After warnings, additional opportunities may be approved under Article 22. Apply through your college when available with a GPA recovery plan; approval is not automatic.\n\nWamda menu: Banner → Electronic Services → Additional Opportunity.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "reg",
+      "w15_extra"
+    ],
+    "reference_detail": "22 | V15: Wamda public guidance; archived menu names may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_deductions",
+    "title_ar": "خصومات المكافأة",
+    "title_en": "Stipend deductions",
+    "patterns_ar": [
+      "خصم المكافاه",
+      "نقص مبلغ المكافاه"
+    ],
+    "patterns_en": [
+      "stipend deduction",
+      "reduced stipend amount"
+    ],
+    "answer_ar": "يُستقطع 10 ريالات لصندوق الطلبة من المكافأة التي تبلغ 850 ريالًا فأكثر، و5 ريالات إن كانت أقل، وفق لائحة صناديق الطلبة. إذا كان الفرق أكبر فافتح تفاصيل المسير لمعرفة التسوية الخاصة بك.",
+    "answer_en": "The student funds regulation specifies SAR 10 from monthly stipends of SAR 850 or more and SAR 5 below that amount. For a larger difference, inspect your individual payroll adjustments.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "fund"
+    ],
+    "reference_detail": "Student funds regulation — financial resources.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_weekend",
+    "title_ar": "المكافأة في الإجازة",
+    "title_en": "Stipend on holidays",
+    "patterns_ar": [
+      "المكافاه يوم الجمعه",
+      "المكافاه يوم السبت",
+      "المكافاه في الاجازه",
+      "اذا وافق 27 الجمعة",
+      "اذا وافق 27 السبت",
+      "المكافاة تصادف الجمعة",
+      "المكافاة تصادف السبت"
+    ],
+    "patterns_en": [
+      "stipend on weekend",
+      "stipend during holiday",
+      "stipend falls on friday",
+      "stipend falls on saturday"
+    ],
+    "answer_ar": "الموعد المعتاد للصرف هو يوم 27 ميلاديًا. إذا صادف الجمعة أو السبت أو إجازة، قد يتقدم أو يتأخر بحسب اعتماد مسير الصرف؛ لذلك لا يمكن تحديد يوم بديل ثابت. تابع إعلان الجامعة أو حالة الإيداع في حسابك البنكي.",
+    "answer_en": "The usual date is the 27th. If it falls on a Friday, Saturday or holiday, payment may move earlier or later depending on payroll approval. There is no verified fixed replacement day; check the university announcement or bank deposit.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "estimate",
+    "reference_ids": [
+      "w_stipend"
+    ],
+    "reference_detail": "Historical usual date; no verified holiday rule.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "iban_format",
+    "title_ar": "صيغة الآيبان السعودي",
+    "title_en": "Saudi IBAN format",
+    "patterns_ar": [
+      "كم رقم الايبان",
+      "صيغه الايبان السعودي"
+    ],
+    "patterns_en": [
+      "saudi iban format",
+      "iban length"
+    ],
+    "answer_ar": "الآيبان السعودي يتكون من 24 خانة، تبدأ بـ SA. استخدم شهادة البنك للتحقق من الرقم؛ لا ترسل الرقم داخل الشات.",
+    "answer_en": "A Saudi IBAN has 24 characters and starts with SA. Use your bank certificate to verify it; never enter the number in this chat.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "sama"
+    ],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_status",
+    "title_ar": "التحقق من الصرف",
+    "title_en": "Check stipend status",
+    "patterns_ar": [
+      "حاله صرف المكافاه",
+      "كيف اتاكد من الصرف"
+    ],
+    "patterns_en": [
+      "check stipend status",
+      "stipend payment status"
+    ],
+    "answer_ar": "تحقق من الحساب البنكي وتفاصيل المكافآت في الخدمات الطلابية إن ظهرت. إذا صدر إعلان ولم تستلم، جهز الشهر ورقمك الجامعي للمراجعة الرسمية.",
+    "answer_en": "Check your bank and any available stipend details in student services. If payment was announced but missing, prepare month and student ID for official follow-up.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_after_graduation",
+    "title_ar": "المكافأة بعد التخرج",
+    "title_en": "Stipend after graduation",
+    "patterns_ar": [
+      "المكافاه بعد التخرج",
+      "مكافاه الخريج"
+    ],
+    "patterns_en": [
+      "stipend after graduation",
+      "graduate stipend"
+    ],
+    "answer_ar": "لا تفترض استمرار المكافأة بعد اعتماد التخرج؛ يعتمد آخر استحقاق على حالة القيد وتاريخها ولوائح الصرف. تحقق من المسير النهائي.",
+    "answer_en": "Do not assume stipends continue after graduation approval; final entitlement depends on enrollment dates and payment rules. Check the last payroll record.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "password_reset",
+    "title_ar": "استعادة كلمة المرور",
+    "title_en": "Password recovery",
+    "patterns_ar": [
+      "استعاده كلمه المرور",
+      "اعاده تعيين كلمه المرور",
+      "استرجاع الرمز"
+    ],
+    "patterns_en": [
+      "reset university password",
+      "password recovery"
+    ],
+    "answer_ar": "استخدم خيار الاستعادة الرسمي إن وجد، أو الدعم الفني للجامعة. لا تشارك رمز التحقق أو كلمة المرور مع أي شخص أو تبيان.",
+    "answer_en": "Use official recovery if available or university IT support. Never share verification codes or passwords with anyone, including Tibyan.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "assignment_confirmation",
+    "title_ar": "التحقق من تسليم الواجب",
+    "title_en": "Assignment confirmation",
+    "patterns_ar": [
+      "كيف اتاكد من تسليم الواجب",
+      "تاكيد تسليم الواجب"
+    ],
+    "patterns_en": [
+      "assignment submission confirmation",
+      "verify assignment submission"
+    ],
+    "answer_ar": "افتح الواجب بعد التسليم، وابحث عن حالة الإرسال والوقت والمرفق. احتفظ بصورة التأكيد؛ رفع الملف دون ضغط التسليم قد لا يكفي.",
+    "answer_en": "Reopen the assignment and verify status, time and attachment. Save confirmation; uploading alone may not submit it.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "upload_error",
+    "title_ar": "خطأ رفع ملف",
+    "title_en": "File upload error",
+    "patterns_ar": [
+      "الواجب ما يرفع",
+      "خطا رفع الملف",
+      "فشل رفع الواجب"
+    ],
+    "patterns_en": [
+      "assignment upload error",
+      "file upload failed"
+    ],
+    "answer_ar": "تحقق من حجم وصيغة الملف والاتصال والمهلة. جرّب متصفحًا آخر، واحفظ رسالة الخطأ وأبلغ المدرس قبل الموعد.",
+    "answer_en": "Check file size, format, connection and deadline. Try another browser, save the error and notify the instructor before the deadline.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "online_exam_error",
+    "title_ar": "مشكلة اختبار إلكتروني",
+    "title_en": "Online exam issue",
+    "patterns_ar": [
+      "اختبار الكتروني علق",
+      "انقطع النت في الاختبار",
+      "اختبار رافد ما يفتح"
+    ],
+    "patterns_en": [
+      "online exam froze",
+      "online exam connection lost"
+    ],
+    "answer_ar": "سجل وقت الخطأ وصورة الشاشة دون إظهار بيانات حساسة. أبلغ المدرس والدعم فورًا واتبع تعليمات المحاولة؛ لا تكرر الدخول إذا منع النظام ذلك.",
+    "answer_en": "Record error time and screenshot without sensitive details. Notify instructor and support immediately; follow attempt rules and avoid prohibited retries.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "course_material",
+    "title_ar": "تحميل المحاضرات",
+    "title_en": "Course materials",
+    "patterns_ar": [
+      "تحميل المحاضرات",
+      "ملفات المقرر",
+      "وين السلايدات"
+    ],
+    "patterns_en": [
+      "download lecture slides",
+      "course materials"
+    ],
+    "answer_ar": "افتح المقرر في رافد ثم المحتوى أو الوحدة التعليمية التي نشرها الأستاذ. إذا لم تظهر الملفات، تحقق من إعلانات المقرر.",
+    "answer_en": "Open the course in Rafid and the published content or learning module. If files are absent, check announcements.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "rafid_mobile",
+    "title_ar": "رافد بالجوال",
+    "title_en": "Rafid on mobile",
+    "patterns_ar": [
+      "رافد بالجوال",
+      "بلاك بورد بالجوال"
+    ],
+    "patterns_en": [
+      "rafid on mobile",
+      "blackboard mobile"
+    ],
+    "answer_ar": "حمّل تطبيق Blackboard الرسمي أو افتح رافد في المتصفح. في التطبيق ابحث عن Baha ثم استخدم حسابك الجامعي، كما ورد في إرشادات المستجدين لعام 1448هـ. بعض الأنشطة قد تتطلب متصفحًا أو جهازًا معينًا.",
+    "answer_en": "Use the official Blackboard app or Rafid in your browser. Search for Baha in the app and use your university account, as described in the 1448 AH newcomer guidance. Some activities may require a specific browser or device.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w_blackboard"
+    ],
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "transcript_difference",
+    "title_ar": "السجل الرسمي وغير الرسمي",
+    "title_en": "Official vs unofficial transcript",
+    "patterns_ar": [
+      "الفرق بين السجل الرسمي",
+      "سجل غير رسمي",
+      "سجل معتمد"
+    ],
+    "patterns_en": [
+      "official vs unofficial transcript",
+      "certified transcript"
+    ],
+    "answer_ar": "نسخة الاطلاع تفيد في متابعة الدرجات؛ الجهة المستقبلة قد تشترط نسخة معتمدة أو قابلة للتحقق. اطلب الإصدار المناسب من الخدمات الأكاديمية.",
+    "answer_en": "An unofficial record helps you review grades; recipients may require certified or verifiable documents. Request the appropriate academic record.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "certificate_error",
+    "title_ar": "خطأ في وثيقة التخرج",
+    "title_en": "Graduation document error",
+    "patterns_ar": [
+      "خطا في وثيقه التخرج",
+      "اسمي غلط في الوثيقه"
+    ],
+    "patterns_en": [
+      "wrong name on certificate",
+      "graduation document error"
+    ],
+    "answer_ar": "لا تعدل الوثيقة بنفسك. جهز رقم الطلب والبيان الصحيح وأرسل طلب تصحيح رسمي للقبول والتسجيل.",
+    "answer_en": "Do not edit the certificate yourself. Prepare request ID and corrected information and submit an official correction request.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "lost_certificate",
+    "title_ar": "بدل فاقد للوثيقة",
+    "title_en": "Replacement certificate",
+    "patterns_ar": [
+      "بدل فاقد وثيقه",
+      "ضاعت وثيقه التخرج"
+    ],
+    "patterns_en": [
+      "lost graduation certificate",
+      "replacement certificate"
+    ],
+    "answer_ar": "ابحث عن خدمة إصدار بدل فاقد أو إعادة إصدار الوثيقة. إن لم تتوفر إلكترونيًا، اطلب المتطلبات من القبول والتسجيل؛ لا أؤكد رسومًا أو مدة غير منشورة.",
+    "answer_en": "Look for replacement or reissue service. If unavailable, ask registration for requirements; no unverified fee or timeframe is asserted.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "document_verification",
+    "title_ar": "التحقق من الوثيقة",
+    "title_en": "Document verification",
+    "patterns_ar": [
+      "التحقق من الوثيقه",
+      "توثيق الشهاده",
+      "باركود الوثيقه"
+    ],
+    "patterns_en": [
+      "verify degree certificate",
+      "document verification"
+    ],
+    "answer_ar": "استخدم رمز التحقق أو الرابط المطبوع على الوثيقة الرسمية إذا توفر، وتأكد من مطابقة البيانات. لا ترفع وثائق شخصية داخل الشات.",
+    "answer_en": "Use the verification code or link on the official document if available and confirm details. Do not upload personal records to chat.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 8,
+    "intent_id": "graduation_clearance",
+    "title_ar": "إخلاء الطرف",
+    "title_en": "Graduation clearance",
+    "patterns_ar": [
+      "كيف اخلي طرف",
+      "اجراءات اخلاء الطرف"
+    ],
+    "patterns_en": [
+      "graduation clearance process",
+      "clearance requirements"
+    ],
+    "answer_ar": "تحقق من حالة إخلاء الطرف في الخدمات الأكاديمية، وسوّ أي التزامات ظاهرة لدى الجهات المختصة، ثم تابع اعتماد الوثيقة.",
+    "answer_en": "Check clearance status in academic services, resolve listed obligations with the relevant offices, then track document approval.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "calendar",
+    "title_ar": "التقويم الأكاديمي",
+    "title_en": "Academic calendar",
+    "patterns_ar": [
+      "التقويم الاكاديمي",
+      "التقويم الجامعي"
+    ],
+    "patterns_en": [
+      "academic calendar",
+      "university calendar"
+    ],
+    "answer_ar": "التقويم الجامعي 1448هـ: بداية الفصل الثاني 17 يناير 2027؛ نهائية الفصل الأول 27 ديسمبر–7 يناير؛ ونهائية الفصل الثاني 6–22 يونيو 2027. افتح الأدوات الأكاديمية لعرض التقويم الكامل الموثق.",
+    "answer_en": "The 1448 AH calendar sets the second-semester start at 17 January 2027, first-semester finals at 27 December–7 January and second-semester finals at 6–22 June 2027. Open Academic Tools for the full documented calendar.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "next_term",
+    "title_ar": "بداية الفصل الثاني",
+    "title_en": "Second term start",
+    "patterns_ar": [
+      "متى يبدا الترم الثاني",
+      "بدايه الفصل الثاني",
+      "متى يبدا الفصل الثاني",
+      "متى يبدا الترم الجاي"
+    ],
+    "patterns_en": [
+      "second semester start",
+      "next term start",
+      "when does second semester start",
+      "when does the next semester start"
+    ],
+    "answer_ar": "بداية الدراسة للفصل الثاني: الأحد 17 يناير 2027. معالجة الجداول 14–21 يناير، والتأجيل 17–21 يناير.",
+    "answer_en": "Second semester starts Sunday 17 January 2027. Schedule processing: 14–21 January; postponement: 17–21 January.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "withdraw_deadline",
+    "title_ar": "آخر موعد للاعتذار",
+    "title_en": "Withdrawal deadline",
+    "patterns_ar": [
+      "اخر موعد للاعتذار",
+      "متى يقفل الاعتذار"
+    ],
+    "patterns_en": [
+      "withdrawal deadline",
+      "last date to withdraw"
+    ],
+    "answer_ar": "آخر موعد للاعتذار عن الفصل أو مقرر: 5 ديسمبر 2026 للفصل الأول، و6 مايو 2027 للفصل الثاني.",
+    "answer_en": "Deadline to withdraw from the semester or a course: 5 Dec 2026 for semester one, and 6 May 2027 for semester two.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 2,
+    "intent_id": "finals_second",
+    "title_ar": "نهائية الفصل الثاني",
+    "title_en": "Second term finals",
+    "patterns_ar": [
+      "اختبارات الترم الثاني",
+      "نهائي الفصل الثاني"
+    ],
+    "patterns_en": [
+      "second term finals",
+      "second semester exams"
+    ],
+    "answer_ar": "تبدأ اختبارات مقررات الإعداد العام في 1 يونيو 2027؛ والاختبارات النهائية للفصل الثاني من 6 إلى 22 يونيو 2027.",
+    "answer_en": "General preparation exams begin 1 June 2027; second-semester final exams run 6–22 June 2027.",
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "evidence_status": "published",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 2",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "crn_registration",
+    "topic_id": 1,
+    "title_ar": "التسجيل برقم CRN",
+    "title_en": "Register using a CRN",
+    "patterns_ar": [
+      "التسجيل برقم crn",
+      "كيف اسجل بال crn",
+      "رقم crn للشعبة"
+    ],
+    "patterns_en": [
+      "register using crn",
+      "course reference number registration",
+      "crn registration"
+    ],
+    "source": "https://banner.bu.edu.sa/",
+    "answer_ar": "CRN هو رقم مرجعي للشعبة. ورد التسجيل باستخدامه ضمن الخدمات المعلنة للعام 1448هـ. احصل على رقم الشعبة المطلوبة من الجدول ثم استخدم خدمة التسجيل برقم CRN في بنر وتحقق من ظهور المقرر.",
+    "answer_en": "A CRN identifies a course section. CRN registration was announced for 1448 AH. Find your section number in the schedule, use the CRN registration service in Banner, and confirm the course appears.",
+    "reference_ids": [
+      "w_services",
+      "guide"
+    ],
+    "evidence_status": "community",
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "transfer_result",
+    "topic_id": 5,
+    "title_ar": "نتيجة طلب التحويل",
+    "title_en": "Transfer application result",
+    "patterns_ar": [
+      "كيف اعرف نتيجة التحويل",
+      "نتائج التحويل",
+      "وين نتيجة التحويل"
+    ],
+    "patterns_en": [
+      "how to check transfer result",
+      "transfer application result",
+      "transfer results"
+    ],
+    "source": "https://banner.bu.edu.sa/",
+    "answer_ar": "بحسب إفادة ومضة للعام 1448هـ: افتح بنر، ثم الخدمات الإلكترونية، ثم السجل التاريخي للمعاملات لمتابعة نتيجة طلب التحويل. هذا لا يعني أن نتائج دفعتك الحالية صدرت.",
+    "answer_en": "According to Wamda’s 1448 AH guidance, open Banner, electronic services, then transaction history to check the transfer result. This does not establish that your current cohort results have been released.",
+    "reference_ids": [
+      "w_transfer_result"
+    ],
+    "evidence_status": "community",
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "student_email",
+    "topic_id": 7,
+    "title_ar": "تفعيل البريد الجامعي",
+    "title_en": "Activate university email",
+    "patterns_ar": [
+      "كيف افعل البريد الجامعي",
+      "تفعيل الايميل الجامعي",
+      "كيف ادخل ايميل الجامعة"
+    ],
+    "patterns_en": [
+      "activate university email",
+      "student email setup",
+      "university outlook login"
+    ],
+    "source": "https://lms.bu.edu.sa/",
+    "answer_ar": "وفق إرشادات المستجدين لعام 1448هـ، استخدم Outlook أو تطبيق البريد المناسب وسجل الدخول ببريدك الجامعي وكلمة المرور الخاصة به. البريد وسيلة تواصل مع أعضاء هيئة التدريس. لا تشارك بيانات الدخول مع تبيان.",
+    "answer_en": "The 1448 AH newcomer guidance recommends Outlook or a suitable email app using your university email and password. University email is used to communicate with faculty. Never share credentials with Tibyan.",
+    "reference_ids": [
+      "w_blackboard"
+    ],
+    "evidence_status": "community",
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "postgrad_registration",
+    "topic_id": 1,
+    "title_ar": "تسجيل الدراسات العليا",
+    "title_en": "Postgraduate registration",
+    "patterns_ar": [
+      "موعد تسجيل الدراسات العليا",
+      "تسجيل مقررات الماجستير",
+      "تسجيل مقررات الدراسات العليا"
+    ],
+    "patterns_en": [
+      "postgraduate registration date",
+      "masters course registration",
+      "graduate course registration"
+    ],
+    "source": "https://banner.bu.edu.sa/",
+    "answer_ar": "أُعلن عن تمديد تسجيل مقررات الدراسات العليا للفصل الأول 1448هـ حتى 29 أغسطس 2026 عبر MyBU. انتهت تلك الفترة. لا يتوفر موعد مؤكد للفترة التالية في المصادر التي راجعتها.",
+    "answer_en": "First-term postgraduate course registration for 1448 AH was extended through 29 August 2026 via MyBU. That window has closed. The reviewed sources do not establish the next registration date.",
+    "reference_ids": [
+      "w_postgrad"
+    ],
+    "evidence_status": "community",
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "english_placement",
+    "topic_id": 5,
+    "title_ar": "اختبار تحديد مستوى الإنجليزية",
+    "title_en": "English placement test",
+    "patterns_ar": [
+      "اختبار تحديد مستوى الانجليزي",
+      "اختبار تحديد مستوى اللغة الانجليزية",
+      "الاعفاء من مقرر الانجليزي"
+    ],
+    "patterns_en": [
+      "english placement test",
+      "english course exemption",
+      "english level assessment"
+    ],
+    "source": "https://portal.bu.edu.sa/ar/home",
+    "answer_ar": "نُقل إعلان يدعو المستجدين لعام 1448هـ إلى اختبار تحديد مستوى الإنجليزية، مع إمكانية الإعفاء أو التسريع الأكاديمي. لا يؤكد المنشور الدرجة المطلوبة أو موعد اختبار جديد.",
+    "answer_en": "A reposted announcement invited 1448 AH new students to an English placement assessment with possible exemption or academic acceleration. The post does not establish a required score or a new test date.",
+    "reference_ids": [
+      "w_placement"
+    ],
+    "evidence_status": "community",
+    "reference_detail": "1448 AH / 2026 · volunteer repost; not independently verified",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "excellence_stipend",
+    "topic_id": 6,
+    "title_ar": "مكافأة التفوق",
+    "title_en": "Excellence stipend",
+    "patterns_ar": [
+      "متى تنزل مكافاة التفوق",
+      "مكافاة التفوق",
+      "متى مكافأة التفوق",
+      "شروط مكافاة التفوق",
+      "كم مكافاة التفوق ومتى تنزل",
+      "كم مكافاة التفوق",
+      "متى استحق مكافاة التفوق"
+    ],
+    "patterns_en": [
+      "when is excellence stipend paid",
+      "excellence stipend",
+      "academic excellence reward",
+      "excellence award conditions",
+      "how much and when is excellence stipend paid"
+    ],
+    "source": "https://banner.bu.edu.sa/",
+    "answer_ar": "مكافأة التفوق **1000 ريال** وفق اللائحة المالية العامة، وهي منفصلة عن المكافأة الشهرية. في إرشادات ومضة السابقة، كان الاستحقاق لمن حقق معدلًا فصليًا 3.50 فأعلى في فصلين متتاليين من العام نفسه باستثناء الصيفي. هذا وصف للشرط المنشور سابقًا، وليس تأكيدًا لشروط الدفعة الحالية. تُصرف بعد احتساب استحقاق السنة واعتماد المسير، ولا يوجد يوم ثابت معلن للصرف.",
+    "answer_en": "The excellence award is **SAR 1,000** under the general financial regulation, separate from the monthly stipend. Historical Wamda guidance described a semester GPA of at least 3.50 in two consecutive semesters of the same academic year, excluding summer; this is historical guidance, not a confirmed current-cohort rule. Payment follows annual eligibility and payroll approval; no fixed payment day is established.",
+    "reference_ids": [
+      "finance41",
+      "w_excellence",
+      "w_excellence_archive"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "General Article 41; historical local payment report.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "transfer_dates",
+    "topic_id": 5,
+    "title_ar": "مواعيد التحويل",
+    "title_en": "Transfer dates",
+    "patterns_ar": [
+      "متى يفتح التحويل",
+      "متى التحويل الداخلي",
+      "موعد التحويل الخارجي",
+      "موعد التحويل",
+      "متى يفتح التحويل الداخلي",
+      "متى يفتح التحويل الخارجي"
+    ],
+    "patterns_en": [
+      "when does transfer open",
+      "transfer dates",
+      "when is internal transfer",
+      "when is external transfer"
+    ],
+    "answer_ar": "التحويل الداخلي للفصل الثاني: 11–13 يناير 2027. استقبال طلبات التحويل الداخلي والخارجي التالي: 5–12 يوليو 2027. دليل التحويل المرفق يخص دورة يوليو 2026؛ تحقق من الشروط المحدثة لكل دورة.",
+    "answer_en": "Second-semester internal transfer: 11–13 Jan 2027. Next internal/external transfer window in the calendar: 5–12 July 2027. The attached guide concerns the July 2026 cycle; check the rules for each new cycle.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "fitr_break",
+    "topic_id": 1,
+    "title_ar": "إجازة عيد الفطر",
+    "title_en": "Eid al-Fitr break",
+    "patterns_ar": [
+      "متى اجازة رمضان",
+      "متى اجازة عيد الفطر",
+      "اجازة الفطر",
+      "متى تبدأ اجازة رمضان",
+      "متى تبدا اجازة عيد الفطر"
+    ],
+    "patterns_en": [
+      "eid al fitr break",
+      "ramadan holiday",
+      "when is eid al fitr break"
+    ],
+    "answer_ar": "تبدأ إجازة عيد الفطر نهاية دوام الخميس 18 فبراير 2027، وتستأنف الدراسة الأحد 14 مارس 2027.",
+    "answer_en": "Eid al-Fitr break begins at the end of Thursday 18 Feb 2027; classes resume Sunday 14 March 2027.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "adha_break",
+    "topic_id": 1,
+    "title_ar": "إجازة عيد الأضحى",
+    "title_en": "Eid al-Adha break",
+    "patterns_ar": [
+      "متى اجازة عيد الاضحى",
+      "اجازة الاضحى"
+    ],
+    "patterns_en": [
+      "eid al adha break"
+    ],
+    "answer_ar": "تبدأ إجازة عيد الأضحى نهاية دوام 6 مايو 2027، وتستأنف الدراسة 23 مايو 2027.",
+    "answer_en": "Eid al-Adha break begins at the end of 6 May 2027; classes resume 23 May 2027.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "midyear_break",
+    "topic_id": 1,
+    "title_ar": "إجازة الفصل الأول",
+    "title_en": "Midyear break",
+    "patterns_ar": [
+      "متى اجازة الترم الاول",
+      "اجازة بين الترمين",
+      "اجازة منتصف العام"
+    ],
+    "patterns_en": [
+      "midyear break",
+      "first semester holiday"
+    ],
+    "answer_ar": "تبدأ إجازة الفصل الأول للطلبة نهاية دوام 7 يناير 2027 وتنتهي 16 يناير 2027، وتبدأ الدراسة 17 يناير.",
+    "answer_en": "Student break begins at the end of 7 Jan 2027 and ends 16 Jan; classes begin 17 Jan.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "postpone_dates",
+    "topic_id": 1,
+    "title_ar": "موعد التأجيل",
+    "title_en": "Postponement dates",
+    "patterns_ar": [
+      "متى يفتح التاجيل",
+      "موعد تاجيل الفصل"
+    ],
+    "patterns_en": [
+      "postponement dates"
+    ],
+    "answer_ar": "تأجيل الفصل الأول: 23–27 أغسطس 2026؛ وتأجيل الفصل الثاني: 17–21 يناير 2027.",
+    "answer_en": "First-semester postponement: 23–27 Aug 2026; second semester: 17–21 Jan 2027.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "readmission_dates",
+    "topic_id": 5,
+    "title_ar": "مواعيد إعادة القيد والفرص",
+    "title_en": "Readmission dates",
+    "patterns_ar": [
+      "متى اعادة القيد",
+      "موعد اعادة القيد",
+      "موعد الفرص الاضافية"
+    ],
+    "patterns_en": [
+      "readmission dates",
+      "extra chance dates"
+    ],
+    "answer_ar": "للفصل الثاني: 27 سبتمبر–10 ديسمبر 2026. للفصل الأول 1449هـ: 18 فبراير–23 مايو 2027.",
+    "answer_en": "For semester two: 27 Sep–10 Dec 2026. For semester one 1449 AH: 18 Feb–23 May 2027.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 1–2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "next_year",
+    "topic_id": 1,
+    "title_ar": "بداية العام 1449هـ",
+    "title_en": "Next academic year",
+    "patterns_ar": [
+      "متى تبدا السنة الجاية",
+      "بداية العام 1449"
+    ],
+    "patterns_en": [
+      "next academic year starts"
+    ],
+    "answer_ar": "تبدأ الدراسة للعام 1449هـ يوم 22 أغسطس 2027، وفق التقويم المرفق.",
+    "answer_en": "Academic year 1449 AH begins 22 August 2027 according to the supplied calendar.",
+    "reference_ids": [
+      "bu_calendar_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Academic calendar 1448 AH · PDF p. 2",
+    "reviewed_on": "2026-12-03",
+    "source": "https://portal.bu.edu.sa/ar/home"
+  },
+  {
+    "intent_id": "transfer_general",
+    "topic_id": 5,
+    "title_ar": "الشروط العامة للتحويل",
+    "title_en": "General transfer requirements",
+    "patterns_ar": [
+      "شروط التحويل",
+      "كم ساعة للتحويل",
+      "كم مرة اقدر احول",
+      "عدد فرص التحويل"
+    ],
+    "patterns_en": [
+      "general transfer requirements",
+      "minimum transfer credits"
+    ],
+    "answer_ar": "الشروط العامة في دليل 1448هـ: معدل تراكمي، 24 ساعة مكتسبة على الأقل، التقديم في الفترة المعلنة، واستيفاء شروط الكلية والتخصص. للطالب فرصتا تحويل داخلي. المفاضلة بالمعدل والمقاعد. توجد قيود على الفصل وطي القيد والانسحاب السابق والتخرج من الجامعة؛ راجع جميع البنود ص5. يمكن لرئيس الجامعة الاستثناء عند توفر الشواغر.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "The general rules require a cumulative GPA, at least 24 earned credits, application within the announced window, and college/program conditions. Two internal transfers are allowed. Selection depends on GPA and seats. Restrictions on dismissal, deregistration, prior withdrawal and BU graduation apply; read all conditions on p.5. The university president may grant exceptions if vacancies exist.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 5",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_cs",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الحاسبات والمعلومات",
+    "title_en": "Computing transfer",
+    "patterns_ar": [
+      "تحويل حاسب",
+      "التحويل الى كلية الحاسبات",
+      "كم معدل التحويل للحاسب",
+      "تحويل علوم الحاسب",
+      "التحويل لتقنية المعلومات",
+      "التحويل لهندسة البرمجيات",
+      "التحويل لنظم المعلومات",
+      "معدل التحويل الى كلية الحاسبات",
+      "كم معدل التحويل لعلوم الحاسب",
+      "كم لازم معدلي عشان احول للحاسب",
+      "التحويل الى علوم الحاسب",
+      "التحويل للحاسب"
+    ],
+    "patterns_en": [
+      "computer science transfer",
+      "computing transfer",
+      "transfer to computing",
+      "minimum gpa for computer science transfer",
+      "transfer to computer science"
+    ],
+    "answer_ar": "الحد الأدنى من 4: داخل الكلية 2.5؛ من كلية أخرى بالجامعة (تخصص علمي) 2.8؛ من تخصص نظري 3.5 مع ثانوية علمية؛ من خارج الجامعة 3.0 أو ما يعادله وتخصص مناظر. يشمل علوم الحاسب وتقنية المعلومات ونظم المعلومات وهندسة البرمجيات.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Minimum out of 4: within college 2.5; other BU college, scientific major 2.8; theoretical major 3.5 with scientific secondary track; external 3.0 or equivalent and corresponding major. Programs: CS, IT, IS and software engineering.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 7",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_engineering",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الهندسة",
+    "title_en": "Engineering transfer",
+    "patterns_ar": [
+      "تحويل هندسة",
+      "التحويل لكلية الهندسة",
+      "معدل التحويل للهندسة",
+      "التحويل الى كلية الهندسة",
+      "كم معدل التحويل للهندسة",
+      "كم المعدل المطلوب للتحويل من علوم الحاسب الى الهندسة"
+    ],
+    "patterns_en": [
+      "engineering transfer",
+      "transfer to engineering",
+      "minimum gpa for engineering transfer",
+      "minimum gpa to transfer from computer science to engineering"
+    ],
+    "answer_ar": "الحد الأدنى من 4: داخل الكلية 2.5؛ من كلية أخرى بالجامعة (علمي) 2.5؛ من تخصص نظري 3.5 مع ثانوية علمية؛ خارجي 2.5 أو ما يعادله وتخصص مناظر. الجدول يبين الإتاحة للطلاب الذكور.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Minimum out of 4: within college 2.5; other BU college (scientific major) 2.5; theoretical major 3.5 with scientific secondary track; external 2.5 or equivalent and corresponding major. Table lists male students.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 6",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_science",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى العلوم",
+    "title_en": "Science transfer",
+    "patterns_ar": [
+      "تحويل كلية العلوم",
+      "معدل التحويل للعلوم",
+      "تحويل للاحياء",
+      "تحويل للكيمياء",
+      "تحويل للفيزياء",
+      "تحويل للرياضيات"
+    ],
+    "patterns_en": [
+      "science college transfer",
+      "biology transfer"
+    ],
+    "answer_ar": "من 4: داخل الكلية 1.75؛ الكيمياء والفيزياء والرياضيات من داخل الجامعة 1.75 (الثانوية علمية للتخصصات النظرية حسب الجدول). الأحياء: 1.75 للتخصصات العلمية و2.75 للنظرية مع ثانوية علمية. خارجي 1.75 أو ما يعادله وتخصص مناظر.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Out of 4: within college 1.75; chemistry, physics and maths from BU 1.75 (scientific secondary track for theoretical majors per table). Biology: 1.75 for scientific majors, 2.75 for theoretical majors with scientific secondary track. External 1.75 or equivalent and corresponding major.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 8",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_business",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الأعمال",
+    "title_en": "Business transfer",
+    "patterns_ar": [
+      "تحويل كلية الاعمال",
+      "معدل التحويل للاعمال",
+      "تحويل ادارة اعمال",
+      "تحويل محاسبة"
+    ],
+    "patterns_en": [
+      "business college transfer",
+      "accounting transfer"
+    ],
+    "answer_ar": "الحد الأدنى 3.5 من 4 للأنواع الثلاثة. التحويل الداخلي للمحاسبة ونظم المعلومات الإدارية مقصور على المقيدين بالكليات الصحية والعلمية أو الكليات النظرية بما فيها كلية الأعمال إذا كانت الثانوية في مسار علمي أو مسار إدارة الأعمال. الخارجي لتخصص مناظر.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Minimum 3.5/4 for all three transfer types. Internal accounting/MIS transfers are restricted to students in scientific/health colleges or theoretical colleges (including Business) if their secondary track was scientific or business administration. External transfers require corresponding majors.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 9",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_law",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الشريعة والقانون",
+    "title_en": "Sharia and law transfer",
+    "patterns_ar": [
+      "تحويل شريعة",
+      "تحويل قانون",
+      "معدل التحويل للقانون"
+    ],
+    "patterns_en": [
+      "law transfer",
+      "sharia transfer"
+    ],
+    "answer_ar": "الشريعة: 2 من 4 لجميع أنواع التحويل. القانون: 3 من 4 لجميع الأنواع. الخارجي لتخصص مناظر أو ما يعادل المعدل.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Sharia: 2/4 for all transfer types. Law: 3/4 for all types. External transfer requires a corresponding major and equivalent GPA where applicable.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 10",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_education",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى التربية",
+    "title_en": "Education transfer",
+    "patterns_ar": [
+      "تحويل كلية التربية",
+      "معدل التحويل للتربية",
+      "تحويل رياض اطفال",
+      "تحويل علوم الرياضة"
+    ],
+    "patterns_en": [
+      "education college transfer",
+      "sports science transfer"
+    ],
+    "answer_ar": "المعدلات من 4 بالترتيب (داخل الكلية، خارج الكلية داخل الجامعة، خارج الجامعة): الفنون الجميلة 2.5/3/3؛ علوم الرياضة 2/2.5/2.7؛ رياض الأطفال والطفولة المبكرة 1.5/1.5/2 (طالبات)؛ الإعاقة العقلية وصعوبات التعلم 2/2/2.5؛ الاضطرابات السلوكية والانفعالية 2/2/2. علوم الرياضة تتطلب اللياقة الطبية واجتياز الاختبارات البدنية والطول والوزن والقوام.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "GPA out of 4 (within college / other BU college / external): fine arts 2.5/3/3; sports science 2/2.5/2.7; kindergarten and early childhood 1.5/1.5/2 (female students); intellectual disability and learning difficulties 2/2/2.5; behavioral and emotional disorders 2/2/2. Sports science requires medical fitness and physical, height, weight and posture tests.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 11",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_arts",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الآداب والعلوم الإنسانية",
+    "title_en": "Arts transfer",
+    "patterns_ar": [
+      "تحويل كلية الاداب",
+      "تحويل لغة عربية",
+      "تحويل لغة انجليزية"
+    ],
+    "patterns_en": [
+      "arts college transfer",
+      "english language transfer"
+    ],
+    "answer_ar": "الحد الأدنى 1 من 4 للتحويل داخل الكلية أو من داخل الجامعة أو خارجها (أو ما يعادله). الخارجي لتخصص مناظر. تشمل اللغة العربية واللغة الإنجليزية.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "Minimum 1/4 for within-college, other BU college and external transfers (or equivalent). External applicants must be in corresponding majors. Arabic and English language programs.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 12",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "intent_id": "transfer_applied",
+    "topic_id": 5,
+    "title_ar": "التحويل إلى الكلية التطبيقية",
+    "title_en": "Applied college transfer",
+    "patterns_ar": [
+      "تحويل الكلية التطبيقية",
+      "معدل التحويل للتطبيقية"
+    ],
+    "patterns_en": [
+      "applied college transfer"
+    ],
+    "answer_ar": "يشترط ألا يكون قد مضى على قبول الطالب في الجامعة أكثر من عام دراسي. تختلف الحدود حسب البرنامج والفرع (المقر الرئيسي، بلجرشي، المخواة، المندق، قلوة) والجنس، وترد بالتفصيل في جداول ص13–14. الخارجي لتخصص مناظر. لا يوجد معدل واحد لكل البرامج.\n\n**دليل يوليو 2026:** القبول بالمفاضلة حسب الشروط والمقاعد المتاحة.",
+    "answer_en": "No more than one academic year may have elapsed since university admission. Thresholds differ by program, branch (main campus, Baljurashi, Al-Makhwah, Al-Mandaq, Qilwah) and gender; see tables on pp.13–14. External transfer is limited to corresponding majors. There is no single GPA threshold.\n\n**July 2026 guide:** admission is competitive and subject to conditions and available seats.",
+    "reference_ids": [
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "Transfer guide 1448 AH (2026) · PDF p. 13–14",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "college_restriction",
+    "title_ar": "قيود الكلية",
+    "title_en": "College restriction",
+    "patterns_ar": [
+      "قيود الكلية",
+      "قيد الكلية",
+      "المادة عليها قيود الكلية"
+    ],
+    "patterns_en": [
+      "college restriction",
+      "college restriction error"
+    ],
+    "answer_ar": "تعني أن الشعبة مخصصة لكلية أخرى. اختر شعبة متاحة لكليتك، أو اطلب من المرشد التحقق من إمكان تسجيلها.",
+    "answer_en": "The section belongs to another college. Choose an eligible section or ask your advisor whether registration is permitted.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_restrictions"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "department_restriction",
+    "title_ar": "قيود القسم",
+    "title_en": "Department restriction",
+    "patterns_ar": [
+      "قيود القسم",
+      "قيد القسم",
+      "المادة مقيدة بالقسم"
+    ],
+    "patterns_en": [
+      "department restriction",
+      "department restriction error"
+    ],
+    "answer_ar": "الشعبة مخصصة لقسم أو تخصص آخر. ابحث عن شعبة تسمح بتسجيل طلاب تخصصك.",
+    "answer_en": "The section is restricted to another department or major. Choose a section open to yours.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_restrictions"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "campus_restriction",
+    "title_ar": "قيود الفرع",
+    "title_en": "Campus restriction",
+    "patterns_ar": [
+      "قيود الفرع",
+      "قيد الفرع",
+      "قيود الفروع"
+    ],
+    "patterns_en": [
+      "campus restriction",
+      "branch restriction"
+    ],
+    "answer_ar": "الشعبة مخصصة لفرع أو شطر مختلف. تحقق من الفرع والشطر قبل اختيار الرقم المرجعي.",
+    "answer_en": "The section is for another campus or student division. Check its campus and division before selecting the CRN.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_restrictions"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "registration_plan",
+    "title_ar": "التسجيل حسب الخطة",
+    "title_en": "Registration by study plan",
+    "patterns_ar": [
+      "التسجيل وفق الخطة",
+      "التسجيل حسب الخطة",
+      "اسجل حسب الخطه"
+    ],
+    "patterns_en": [
+      "register by study plan",
+      "registration by study plan"
+    ],
+    "answer_ar": "من بنر افتح التسجيل ثم خيار التسجيل وفق الخطة الدراسية وحدد المقررات المطلوبة. هذه تسمية المسار في شرح ومضة الأرشيفي؛ قد تختلف تسمية القائمة.",
+    "answer_en": "In Banner, open Registration and select registration by study plan, then choose courses. The archived Wamda guide documents this menu; labels may differ.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_registration",
+      "w_services"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "new_student_schedule",
+    "title_ar": "جدول الطالب المستجد",
+    "title_en": "New student timetable",
+    "patterns_ar": [
+      "جدول المستجدين",
+      "جدول الطالب المستجد",
+      "اطبع جدول المستجد"
+    ],
+    "patterns_en": [
+      "new student timetable",
+      "freshman schedule"
+    ],
+    "answer_ar": "بعد إتاحة جدولك، ادخل بنر واختر طباعة الجدول الدراسي. ستظهر الشعب والأوقات المسجلة لك.",
+    "answer_en": "Once your timetable is available, sign in to Banner and choose Print Class Schedule to see enrolled sections and times.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_schedule"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "new_student_credentials",
+    "title_ar": "بيانات الدخول للمستجد",
+    "title_en": "New student login details",
+    "patterns_ar": [
+      "بيانات دخول المستجدين",
+      "كلمة مرور المستجد",
+      "بيانات بنر للمستجد"
+    ],
+    "patterns_en": [
+      "new student credentials",
+      "freshman login details"
+    ],
+    "answer_ar": "وفق إرشادات دفعة 1447هـ، تصل بيانات بنر للمستجد برسالة نصية؛ اسم المستخدم هو الرقم الجامعي. غيّر كلمة المرور عند الدخول ولا تشاركها مع أحد.",
+    "answer_en": "The 1447 AH orientation explains that initial Banner credentials arrive by SMS; the username is your student number. Change the password when prompted and keep it private.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_credentials"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "iban_correction",
+    "title_ar": "تصحيح آيبان خاطئ",
+    "title_en": "Correct a wrong IBAN",
+    "patterns_ar": [
+      "الايبان غلط",
+      "ايبان مو باسمي",
+      "حساب بنكي خاطئ",
+      "الغاء رقم الايبان"
+    ],
+    "patterns_en": [
+      "wrong iban",
+      "iban not in my name",
+      "cancel incorrect iban"
+    ],
+    "answer_ar": "إذا سجلت آيبانًا خاطئًا أو ليس باسمك، يوضح إعلان المستجدين 1447هـ إمكانية طلب إلغائه عبر rd@bu.edu.sa من بريدك الجامعي. ثم سجل حسابًا باسمك وفق خدمة بنر. لا ترسل بيانات الدخول أو الآيبان لتبيان.",
+    "answer_en": "For an incorrect IBAN or one not in your name, the 1447 AH notice directs students to request cancellation via rd@bu.edu.sa from university email. Then register your own account through Banner. Never share banking credentials with Tibyan.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_iban"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_contact",
+    "title_ar": "التواصل مع إدارة المكافآت",
+    "title_en": "Stipend office contact",
+    "patterns_ar": [
+      "ايميل المكافآت",
+      "بريد المكافآت",
+      "كيف اتواصل مع المكافآت"
+    ],
+    "patterns_en": [
+      "stipend office email",
+      "contact stipend office"
+    ],
+    "answer_ar": "البريد الذي نشرته ومضة للتواصل مع إدارة المكافآت هو **rd@bu.edu.sa**. اذكر المشكلة والشهر من بريدك الجامعي، دون إرسال كلمة المرور.",
+    "answer_en": "Wamda lists **rd@bu.edu.sa** for stipend inquiries. Describe the issue and month using university email; never send your password.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_rewards",
+      "w15_iban"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "office_apps",
+    "title_ar": "برامج أوفيس للطلاب",
+    "title_en": "Office apps for students",
+    "patterns_ar": [
+      "اوفيس مجاني",
+      "برامج اوفيس للطلاب",
+      "وورد مجاني للطلاب",
+      "مايكروسوفت 365"
+    ],
+    "patterns_en": [
+      "free office for students",
+      "office 365 student",
+      "microsoft 365 university"
+    ],
+    "answer_ar": "استخدم بريدك الجامعي للتحقق من ترخيص Microsoft 365 التعليمي. يوضح دليل ومضة إمكانية استخدام Word وExcel وPowerPoint وOneDrive؛ توفر التثبيت والمزايا يعتمد على الترخيص الحالي.",
+    "answer_en": "Use university email to check your Microsoft 365 education entitlement. Wamda describes Word, Excel, PowerPoint and OneDrive; installation and features depend on the current license.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_office",
+      "w15_fresh"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "email_activation",
+    "title_ar": "تفعيل حساب البريد لأول مرة",
+    "title_en": "Activate university email",
+    "patterns_ar": [
+      "كيف افعل البريد من بنر",
+      "تفعيل ايميل من بنر",
+      "تفعيل البريد لاول مرة"
+    ],
+    "patterns_en": [
+      "activate email in banner",
+      "first time email activation"
+    ],
+    "answer_ar": "في شرح ومضة: بنر ← تفعيل البريد الإلكتروني ← تعيين كلمة مرور، ثم الدخول إلى Outlook بالبريد الجامعي. قد تتغير تسمية الخدمة.",
+    "answer_en": "Wamda documents Banner → email activation → set a password, then sign into Outlook with your university email. Menu labels may change.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_fresh",
+      "w15_office",
+      "w_blackboard",
+      "w15_email_setup"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "advisor_missing",
+    "title_ar": "المرشد الأكاديمي غير ظاهر",
+    "title_en": "Advisor not listed",
+    "patterns_ar": [
+      "المرشد مو ظاهر",
+      "ما عندي مرشد اكاديمي",
+      "المرشد غير موجود"
+    ],
+    "patterns_en": [
+      "advisor not listed",
+      "no academic advisor assigned"
+    ],
+    "answer_ar": "إذا لم تجد اسم المرشد في معلومات الإرشاد الأكاديمي داخل بنر، تواصل مع رئيس قسمك لتحديد المرشد.",
+    "answer_en": "If no advisor is listed in Banner academic advising information, contact your department chair to identify your assigned advisor.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_advisor"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "transfer_pending",
+    "title_ar": "طلب التحويل تحت الإجراء",
+    "title_en": "Transfer request pending",
+    "patterns_ar": [
+      "التحويل تحت الاجراء",
+      "طلب التحويل قيد الاجراء",
+      "معاملة التحويل معلقة"
+    ],
+    "patterns_en": [
+      "transfer request pending",
+      "transfer under processing"
+    ],
+    "answer_ar": "وجود المعاملة تحت الإجراء يعني أنها لم تُحسم بعد. تابع حالتها في بنر ضمن المعاملات الجارية أو سجل المعاملات؛ لا تعتبرها موافقة قبل ظهور القرار.",
+    "answer_en": "A pending transaction is not a decision. Track it under ongoing transactions or transaction history in Banner; wait for an explicit approval.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_transfer_status",
+      "w_transfer_result"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "after_transfer",
+    "title_ar": "بعد قبول التحويل",
+    "title_en": "After transfer acceptance",
+    "patterns_ar": [
+      "بعد قبول التحويل",
+      "انقبلت تحويل وش اسوي",
+      "تم قبول تحويلي"
+    ],
+    "patterns_en": [
+      "after transfer acceptance",
+      "transfer approved what next"
+    ],
+    "answer_ar": "تواصل مع القسم الجديد لتحديد المرشد ومعادلة المقررات، ثم رتب جدولك خلال فترة التسجيل المعتمدة.",
+    "answer_en": "Contact the new department to arrange advising and course equivalencies, then organize registration within the announced period.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_after_transfer"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 1,
+    "intent_id": "postpone_vs_withdraw",
+    "title_ar": "الفرق بين التأجيل والاعتذار",
+    "title_en": "Postponement versus withdrawal",
+    "patterns_ar": [
+      "الفرق بين التأجيل والاعتذار",
+      "اجل او اعتذر",
+      "التأجيل ولا الاعتذار"
+    ],
+    "patterns_en": [
+      "postponement versus withdrawal",
+      "difference between postponement and withdrawal"
+    ],
+    "answer_ar": "التأجيل يكون في بداية الفصل ولا يدخل في مدة التخرج، بينما الاعتذار عن الفصل يكون بعد بدء الدراسة ويحسب ضمن المدة النظامية. الاعتذار عن مقرر خدمة مختلفة. مواعيد كل إجراء في التقويم الجامعي.",
+    "answer_en": "Postponement occurs early in the term and is excluded from the graduation duration; term withdrawal occurs after study begins and counts toward the regular duration. Course withdrawal is separate. See the academic calendar for deadlines.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "reg",
+      "w15_difference",
+      "bu_calendar_1448"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 5,
+    "intent_id": "student_transport",
+    "title_ar": "النقل الجامعي للطالبات",
+    "title_en": "University transport for female students",
+    "patterns_ar": [
+      "النقل الجامعي للطالبات",
+      "باصات الجامعة للطالبات",
+      "تسجيل النقل الجامعي"
+    ],
+    "patterns_en": [
+      "female student transport",
+      "university bus registration"
+    ],
+    "answer_ar": "عند فتح التسجيل، تقدم الطالبة عبر الخدمات الذاتية الأكاديمية myBU وتختار خدمة النقل والمسار المتاح. لا يوجد هنا موعد مؤكد لفتح نافذة جديدة.",
+    "answer_en": "When applications open, female students apply through myBU academic self-service and choose the available transport route. No new opening date is confirmed here.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_transport"
+    ],
+    "reference_detail": "Public Wamda post; procedure or explanatory guidance, not a new official regulation.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "email_format",
+    "title_ar": "صيغة البريد الجامعي",
+    "title_en": "University email format",
+    "patterns_ar": [
+      "صيغة البريد الجامعي",
+      "وش ايميلي الجامعي",
+      "كيف اعرف ايميل الجامعة"
+    ],
+    "patterns_en": [
+      "university email format",
+      "what is my university email"
+    ],
+    "answer_ar": "الصيغة المنشورة في دليل ومضة للطلاب هي: `رقمك_الجامعي@stu.bu.edu.sa`. استخدم كلمة المرور التي عينتها عند التفعيل.",
+    "answer_en": "The archived student guide gives the format `student_number@stu.bu.edu.sa`. Use the password you set when activating the account.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_email_format"
+    ],
+    "reference_detail": "Wamda public guidance; archived details may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "rafid_vs_blackboard",
+    "title_ar": "الفرق بين رافد والبلاك بورد",
+    "title_en": "Rafid versus Blackboard",
+    "patterns_ar": [
+      "الفرق بين رافد والبلاك بورد",
+      "رافد ولا بلاك بورد",
+      "ايش الفرق بين رافد والبلاكبورد"
+    ],
+    "patterns_en": [
+      "difference between rafid and blackboard",
+      "rafid versus blackboard"
+    ],
+    "answer_ar": "رافد هو نظام إدارة التعلم الخاص بالجامعة، ويمكن الوصول إلى خدمات التعلم عبر موقع النظام أو تطبيق Blackboard. كلاهما يستخدم الحساب الجامعي. اتبع تعليمات المقرر للاختبارات.",
+    "answer_en": "Rafid is the university learning environment, accessible through the web system or Blackboard app using university credentials. Follow course instructions for exams.",
+    "source": "https://lms.bu.edu.sa/",
+    "evidence_status": "community",
+    "reference_ids": [
+      "w15_fresh",
+      "w15_email_setup"
+    ],
+    "reference_detail": "Wamda public guidance; archived details may change.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 6,
+    "intent_id": "stipend_cs",
+    "title_ar": "مكافأة طالب الحاسب",
+    "title_en": "Computer science stipend",
+    "patterns_ar": [
+      "كم يعطون طالب علوم الحاسب كل شهر",
+      "كم مكافاة طالب الحاسب",
+      "كم مكافاة طلاب الحاسب",
+      "كم مكافاة علوم الحاسب",
+      "مكافاة تخصص الحاسب",
+      "كم راتب طالب الحاسب"
+    ],
+    "patterns_en": [
+      "computer science stipend",
+      "how much is the computer science stipend",
+      "monthly stipend for computer science students"
+    ],
+    "answer_ar": "**990 ريال شهريًا** لطالب علوم الحاسب المستحق للمكافأة (1000 ريال قبل خصم 10 ريالات لصندوق الطلبة).",
+    "answer_en": "**SAR 990 per month** for an eligible computer science student (SAR 1,000 before the SAR 10 student-fund deduction).",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "published",
+    "reference_ids": [
+      "finance41",
+      "fund",
+      "cua_index"
+    ],
+    "reference_detail": "General financial regulations; computer science amount also confirmed by project owner, 2026-12-03.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "topic_id": 7,
+    "intent_id": "banner_password",
+    "title_ar": "استعادة كلمة مرور بنر",
+    "title_en": "Reset Banner password",
+    "patterns_ar": [
+      "نسيت باسورد بنر",
+      "نسيت باسورد البنر",
+      "نسيت كلمة مرور بنر",
+      "نسيت كلمة المرور في بنر",
+      "استعادة كلمة مرور بنر",
+      "استرجاع باسورد بانر",
+      "نسيت رمز جامعتي"
+    ],
+    "patterns_en": [
+      "forgot banner password",
+      "reset banner password",
+      "mybu password reset",
+      "forgot my banner password"
+    ],
+    "answer_ar": "افتح بنر واختر استعادة كلمة المرور، ثم استخدم رقم السجل المدني واتبع خطوات الاستعادة الظاهرة. لا ترسل رقم السجل المدني أو كلمة المرور أو رمز التحقق في المحادثة.",
+    "answer_en": "Open Banner, choose password recovery, enter your civil registry number on the official portal, and follow the displayed recovery steps. Never share your civil ID, password or verification code in the chat.",
+    "source": "https://banner.bu.edu.sa/",
+    "evidence_status": "guidance",
+    "reference_ids": [],
+    "reference_detail": "Recovery by civil registry number confirmed by project owner on 2026-12-03; portal flow not independently tested.",
+    "reviewed_on": "2026-12-03"
+  },
+  {
+    "intent_id": "transfer_health_archive",
+    "topic_id": 5,
+    "title_ar": "التحويل للتخصصات الصحية (دليل 1447هـ)",
+    "title_en": "Health program transfers (1447 AH guide)",
+    "patterns_ar": [
+      "تحويل طب",
+      "تحويل للطب",
+      "تحويل صيدلة",
+      "تحويل للصيدلة",
+      "تحويل تمريض",
+      "تحويل للتمريض",
+      "تحويل علوم طبية تطبيقية",
+      "شروط التحويل للتخصصات الصحية",
+      "كيف احول طب",
+      "كيف احول للطب",
+      "هل التحويل للتخصصات الصحية متاح"
+    ],
+    "patterns_en": [
+      "transfer to medicine",
+      "transfer to pharmacy",
+      "transfer to nursing",
+      "transfer to applied medical sciences",
+      "health program transfer requirements",
+      "can i transfer to medicine",
+      "how do i transfer to medicine"
+    ],
+    "answer_ar": "في دليل **1447هـ**: الطب 3.75 من 4 للتحويل الداخلي من تخصص صحي (الخارجي غير متاح في ذلك الدليل)؛ الصيدلة والتمريض 3.5 داخليًا من تخصص صحي وخارجيًا من تخصص مناظر؛ العلوم الطبية التطبيقية 1.5 داخليًا من تخصص صحي و3 خارجيًا من تخصص مناظر. هذه الكليات غير مدرجة في دليل دورة يوليو 2026 (1448هـ)، لذلك لا يمكن اعتبار هذه الشروط إتاحة للتحويل حاليًا.",
+    "answer_en": "The **1447 AH** guide specified: Medicine 3.75/4 for internal transfers from health programs (external transfers unavailable in that guide); Pharmacy and Nursing 3.5 for internal health-program or external corresponding-program transfers; Applied Medical Sciences 1.5 internally and 3 externally. These colleges are not listed in the July 2026 (1448 AH) guide, so these historical thresholds do not establish current availability.",
+    "reference_ids": [
+      "bu_transfer_1447_upload",
+      "bu_transfer_1448"
+    ],
+    "evidence_status": "published",
+    "reference_detail": "1447 guide PDF pp. 8, 10–11, 13–14, 16–17; 1448 guide contents p. 3.",
+    "reviewed_on": "2026-12-03",
+    "source": "https://banner.bu.edu.sa/"
+  }
+]

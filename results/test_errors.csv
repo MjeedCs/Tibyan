@@ -1,0 +1,14 @@
+﻿method,id,question,language,expected_topic_id,predicted_topic_id,correct,error_type,reason,score,matched_keywords,answer
+baseline,4,متى تظهر نَتَائِج الاختبار؟,ar,2,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,5,هل أقدر أقدم عُذر؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,6,وين أسجل في التّدريب التعاوني؟,ar,4,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,7,كيف أتواصل مع مُرشدي؟,ar,5,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,8,ليش تأخرت المكافأة؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,9,ما يفتح معي البلاك بورد!,ar,7,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,10,أحتاج إفادة تثبت أني طالب.,ar,8,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,11,How do I REGISTER?,en,1,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,12,Where can I view my ATTENDANCE?,en,3,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,13,How do I apply for an Internship?,en,4,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,14,Who is my academic advisor?,en,5,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,16,I cannot access BLACKBOARD.,en,7,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,17,Where can I get a transcript?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."

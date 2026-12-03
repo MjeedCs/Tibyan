@@ -1,0 +1,95 @@
+﻿method,id,question,language,expected_topic_id,predicted_topic_id,correct,error_type,reason,score,matched_keywords,answer
+baseline,1,تَسْجِيل؟,ar,1,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,2,إضافة؟,ar,1,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,3,REGISTER!,en,1,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,4,Can I DROP?,en,1,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,5,دَرَجَات؟,ar,2,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,6,نَتِيجَة؟,ar,2,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,7,EXAMS!,en,2,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,8,GPA?,en,2,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,9,غِيَاب؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,10,حِرْمَان؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,11,ABSENCE?,en,3,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,12,ATTENDANCE!,en,3,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,13,تَدْرِيب؟,ar,4,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,14,تَخَرُّج؟,ar,4,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,15,INTERNSHIP!,en,4,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,16,CO-OP?,en,4,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,17,مُرْشِد؟,ar,5,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,18,إرشاد؟,ar,5,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,19,ADVISER?,en,5,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,20,STUDY PLAN!,en,5,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,21,مُكَافَأَة؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,22,آيبان؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,23,STIPENDS!,en,6,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,24,IBAN?,en,6,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,25,بِلَاك بُورْد؟,ar,7,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,26,وَاجِب؟,ar,7,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,27,E-learning?,en,7,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,28,LMS!,en,7,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,29,إِفَادَة؟,ar,8,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,30,وَثَائِق؟,ar,8,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,31,CERTIFICATE?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,32,TRANSCRIPT!,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,33,كيف أطبخ مادة غذائية؟,ar,,1,False,false_positive,matched,1,,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+baseline,34,Is this a school project for my child?,en,,4,False,false_positive,matched,1,,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+baseline,35,هل الجامعة قريبة من البحر؟,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,36,What is the capital of France?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,37,أريد تغيير تخصصي,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,38,How do I get a parking permit?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,39,هل أستطيع تقديم طلب استرحام؟,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,40,What is the cafeteria menu?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,41,متى تنزل فلوسي الشهرية؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,42,Where can I get proof that I study here?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,43,كيف أعرف كم يوم ما حضرت؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,44,Where can I see my marks,en,2,2,True,,matched,1,,"Check grades, exam results and GPA in the academic portal once results are published. Contact your department about grade appeals."
+baseline,45,وين ألقى جدول,ar,1,1,True,,matched,1,,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+baseline,46,What about course registration,en,1,1,True,,matched,2,,"Use the academic portal to register, add or drop courses during the announced period. Check the academic calendar or your advisor for postponement procedures."
+baseline,47,هل أقدر أغير موعد اختبار بسبب غياب؟,ar,,2,False,false_positive,matched,1,,يمكنك مراجعة درجاتك ونتائج الاختبارات والمعدل في البوابة الأكاديمية بعد اعتماد النتائج. للاستفسار عن التظلم، راجع القسم المختص.
+tibyan,1,تَسْجِيل؟,ar,1,1,True,,matched,1,تسجيل,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+tibyan,2,إضافة؟,ar,1,1,True,,matched,1,اضافه,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+tibyan,3,REGISTER!,en,1,1,True,,matched,1,register,"Use the academic portal to register, add or drop courses during the announced period. Check the academic calendar or your advisor for postponement procedures."
+tibyan,4,Can I DROP?,en,1,1,True,,matched,1,drop,"Use the academic portal to register, add or drop courses during the announced period. Check the academic calendar or your advisor for postponement procedures."
+tibyan,5,دَرَجَات؟,ar,2,2,True,,matched,1,درجات,يمكنك مراجعة درجاتك ونتائج الاختبارات والمعدل في البوابة الأكاديمية بعد اعتماد النتائج. للاستفسار عن التظلم، راجع القسم المختص.
+tibyan,6,نَتِيجَة؟,ar,2,2,True,,matched,1,نتيجه,يمكنك مراجعة درجاتك ونتائج الاختبارات والمعدل في البوابة الأكاديمية بعد اعتماد النتائج. للاستفسار عن التظلم، راجع القسم المختص.
+tibyan,7,EXAMS!,en,2,2,True,,matched,1,exams,"Check grades, exam results and GPA in the academic portal once results are published. Contact your department about grade appeals."
+tibyan,8,GPA?,en,2,2,True,,matched,1,gpa,"Check grades, exam results and GPA in the academic portal once results are published. Contact your department about grade appeals."
+tibyan,9,غِيَاب؟,ar,3,3,True,,matched,1,غياب,راجع سجل الحضور وأبلغ مدرس المقرر عند الغياب. تحقق من لائحة الدراسة والاختبارات لمعرفة حد الغياب وإجراءات تقديم الأعذار والحرمان.
+tibyan,10,حِرْمَان؟,ar,3,3,True,,matched,1,حرمان,راجع سجل الحضور وأبلغ مدرس المقرر عند الغياب. تحقق من لائحة الدراسة والاختبارات لمعرفة حد الغياب وإجراءات تقديم الأعذار والحرمان.
+tibyan,11,ABSENCE?,en,3,3,True,,matched,1,absence,"Review your attendance record and inform your instructor if you are absent. Check the current study and examination regulations for absence limits, excuses and course denial."
+tibyan,12,ATTENDANCE!,en,3,3,True,,matched,1,attendance,"Review your attendance record and inform your instructor if you are absent. Check the current study and examination regulations for absence limits, excuses and course denial."
+tibyan,13,تَدْرِيب؟,ar,4,4,True,,matched,1,تدريب,راجع القسم لمعرفة شروط تسجيل مشروع التخرج أو التدريب التعاوني والساعات المطلوبة ومواعيد التقديم.
+tibyan,14,تَخَرُّج؟,ar,4,4,True,,matched,1,تخرج,راجع القسم لمعرفة شروط تسجيل مشروع التخرج أو التدريب التعاوني والساعات المطلوبة ومواعيد التقديم.
+tibyan,15,INTERNSHIP!,en,4,4,True,,matched,1,internship,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+tibyan,16,CO-OP?,en,4,4,True,,matched,2,co op,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+tibyan,17,مُرْشِد؟,ar,5,5,True,,matched,1,مرشد,تواصل مع المرشد الأكاديمي المعين لك أو منسق الإرشاد في القسم لمراجعة خطتك الدراسية واختيار المقررات.
+tibyan,18,إرشاد؟,ar,5,5,True,,matched,1,ارشاد,تواصل مع المرشد الأكاديمي المعين لك أو منسق الإرشاد في القسم لمراجعة خطتك الدراسية واختيار المقررات.
+tibyan,19,ADVISER?,en,5,5,True,,matched,1,adviser,Contact your assigned academic advisor or departmental advising coordinator for help with your study plan and course choices.
+tibyan,20,STUDY PLAN!,en,5,5,True,,matched,2,study plan,Contact your assigned academic advisor or departmental advising coordinator for help with your study plan and course choices.
+tibyan,21,مُكَافَأَة؟,ar,6,6,True,,matched,1,مكافاه,راجع قسم المكافآت أو الخدمات الطلابية للتحقق من حالة المكافأة واستحقاقها وتحديث بيانات الحساب البنكي.
+tibyan,22,آيبان؟,ar,6,6,True,,matched,1,ايبان,راجع قسم المكافآت أو الخدمات الطلابية للتحقق من حالة المكافأة واستحقاقها وتحديث بيانات الحساب البنكي.
+tibyan,23,STIPENDS!,en,6,6,True,,matched,1,stipends,"Contact student financial services to check stipend status, eligibility and bank account details."
+tibyan,24,IBAN?,en,6,6,True,,matched,1,iban,"Contact student financial services to check stipend status, eligibility and bank account details."
+tibyan,25,بِلَاك بُورْد؟,ar,7,7,True,,matched,2,بلاك بورد,استخدم منصة التعلم المعتمدة للوصول إلى محتوى المقررات والواجبات والمحاضرات. عند وجود مشكلة تقنية تواصل مع الدعم الفني.
+tibyan,26,وَاجِب؟,ar,7,7,True,,matched,1,واجب,استخدم منصة التعلم المعتمدة للوصول إلى محتوى المقررات والواجبات والمحاضرات. عند وجود مشكلة تقنية تواصل مع الدعم الفني.
+tibyan,27,E-learning?,en,7,7,True,,matched,2,e learning,"Use the approved learning platform to access course materials, assignments and virtual classes. Contact technical support if you encounter a technical issue."
+tibyan,28,LMS!,en,7,7,True,,matched,1,lms,"Use the approved learning platform to access course materials, assignments and virtual classes. Contact technical support if you encounter a technical issue."
+tibyan,29,إِفَادَة؟,ar,8,8,True,,matched,1,افاده,يمكنك الاستفسار عن طلب السجل الأكاديمي أو إفادة الطالب أو الوثائق من البوابة الأكاديمية أو عمادة القبول والتسجيل.
+tibyan,30,وَثَائِق؟,ar,8,8,True,,matched,1,وثايق,يمكنك الاستفسار عن طلب السجل الأكاديمي أو إفادة الطالب أو الوثائق من البوابة الأكاديمية أو عمادة القبول والتسجيل.
+tibyan,31,CERTIFICATE?,en,8,8,True,,matched,1,certificate,"Check the academic portal or contact admissions and registration to request an academic transcript, enrollment letter or other student documents."
+tibyan,32,TRANSCRIPT!,en,8,8,True,,matched,1,transcript,"Check the academic portal or contact admissions and registration to request an academic transcript, enrollment letter or other student documents."
+tibyan,33,كيف أطبخ مادة غذائية؟,ar,,1,False,false_positive,matched,1,ماده,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+tibyan,34,Is this a school project for my child?,en,,4,False,false_positive,matched,1,project,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+tibyan,35,هل الجامعة قريبة من البحر؟,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,36,What is the capital of France?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+tibyan,37,أريد تغيير تخصصي,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,38,How do I get a parking permit?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+tibyan,39,هل أستطيع تقديم طلب استرحام؟,ar,,,True,,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,40,What is the cafeteria menu?,en,,,True,,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+tibyan,41,متى تنزل فلوسي الشهرية؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,42,Where can I get proof that I study here?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+tibyan,43,كيف أعرف كم يوم ما حضرت؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,44,Where can I see my marks,en,2,2,True,,matched,1,marks,"Check grades, exam results and GPA in the academic portal once results are published. Contact your department about grade appeals."
+tibyan,45,وين ألقى جدول,ar,1,1,True,,matched,1,جدول,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+tibyan,46,What about course registration,en,1,1,True,,matched,2,course registration,"Use the academic portal to register, add or drop courses during the announced period. Check the academic calendar or your advisor for postponement procedures."
+tibyan,47,هل أقدر أغير موعد اختبار بسبب غياب؟,ar,,,True,,ambiguous,1,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.

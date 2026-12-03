@@ -1,0 +1,24 @@
+{
+  "dataset": "diagnostic_set.json",
+  "questions": 47,
+  "methods": {
+    "baseline": {
+      "correct": 9,
+      "accuracy": 0.1915,
+      "errors": 38,
+      "error_types": {
+        "missed_keyword": 35,
+        "false_positive": 3
+      }
+    },
+    "tibyan": {
+      "correct": 42,
+      "accuracy": 0.8936,
+      "errors": 5,
+      "error_types": {
+        "false_positive": 2,
+        "missed_keyword": 3
+      }
+    }
+  }
+}

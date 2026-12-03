@@ -1,0 +1,250 @@
+[
+  {
+    "id": "faculty_return",
+    "ar": "عودة هيئة التدريس",
+    "en": "Faculty return",
+    "start": "2026-08-23",
+    "end": "2026-08-23",
+    "page": 1
+  },
+  {
+    "id": "term1_start",
+    "ar": "بداية الفصل الأول",
+    "en": "First semester starts",
+    "start": "2026-08-23",
+    "end": "2026-08-23",
+    "page": 1
+  },
+  {
+    "id": "term1_schedule",
+    "ar": "معالجة تسجيل جداول الفصل الأول",
+    "en": "First-semester schedule processing",
+    "start": "2026-08-23",
+    "end": "2026-08-29",
+    "page": 1
+  },
+  {
+    "id": "term1_postpone",
+    "ar": "فترة تأجيل الفصل الأول",
+    "en": "First-semester postponement window",
+    "start": "2026-08-23",
+    "end": "2026-08-27",
+    "page": 1
+  },
+  {
+    "id": "national_day",
+    "ar": "إجازة اليوم الوطني",
+    "en": "National Day holiday",
+    "start": "2026-09-23",
+    "end": "2026-09-24",
+    "page": 1
+  },
+  {
+    "id": "term2_readmit",
+    "ar": "طلبات إعادة القيد والفرص الإضافية للفصل الثاني",
+    "en": "Second-semester readmission and extra chances",
+    "start": "2026-09-27",
+    "end": "2026-12-10",
+    "page": 1
+  },
+  {
+    "id": "autumn",
+    "ar": "بداية إجازة الخريف (نهاية دوام)",
+    "en": "Autumn break begins (end of working day)",
+    "start": "2026-11-19",
+    "end": "2026-11-19",
+    "page": 1
+  },
+  {
+    "id": "autumn_return",
+    "ar": "استئناف الدراسة بعد الخريف",
+    "en": "Classes resume after autumn break",
+    "start": "2026-11-29",
+    "end": "2026-11-29",
+    "page": 1
+  },
+  {
+    "id": "withdraw1",
+    "ar": "آخر موعد للاعتذار عن الفصل الأول أو مقرر",
+    "en": "First-semester/course withdrawal deadline",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "page": 1
+  },
+  {
+    "id": "early2",
+    "ar": "التسجيل الذاتي المبكر للفصل الثاني",
+    "en": "Second-semester early self-registration",
+    "start": "2026-12-20",
+    "end": "2027-01-07",
+    "page": 1
+  },
+  {
+    "id": "prep1",
+    "ar": "بداية اختبارات مقررات الإعداد العام للفصل الأول",
+    "en": "First-semester general preparation exams begin",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "page": 1
+  },
+  {
+    "id": "final1",
+    "ar": "الاختبارات النهائية للفصل الأول",
+    "en": "First-semester final exams",
+    "start": "2026-12-27",
+    "end": "2027-01-07",
+    "page": 1
+  },
+  {
+    "id": "break1",
+    "ar": "إجازة الفصل الأول (تبدأ نهاية الدوام)",
+    "en": "First-semester break (begins end of working day)",
+    "start": "2027-01-07",
+    "end": "2027-01-16",
+    "page": 1
+  },
+  {
+    "id": "transfer2",
+    "ar": "استقبال طلبات التحويل الداخلي للفصل الثاني",
+    "en": "Second-semester internal transfer applications",
+    "start": "2027-01-11",
+    "end": "2027-01-13",
+    "page": 1
+  },
+  {
+    "id": "schedule2",
+    "ar": "معالجة تسجيل جداول الفصل الثاني",
+    "en": "Second-semester schedule processing",
+    "start": "2027-01-14",
+    "end": "2027-01-21",
+    "page": 2
+  },
+  {
+    "id": "term2_start",
+    "ar": "بداية الفصل الثاني",
+    "en": "Second semester starts",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "page": 2
+  },
+  {
+    "id": "postpone2",
+    "ar": "فترة تأجيل الفصل الثاني",
+    "en": "Second-semester postponement window",
+    "start": "2027-01-17",
+    "end": "2027-01-21",
+    "page": 2
+  },
+  {
+    "id": "readmit_next",
+    "ar": "طلبات إعادة القيد والفرص الإضافية للفصل الأول 1449هـ",
+    "en": "Readmission and extra chances for first semester 1449 AH",
+    "start": "2027-02-18",
+    "end": "2027-05-23",
+    "page": 2
+  },
+  {
+    "id": "fitr",
+    "ar": "بداية إجازة عيد الفطر (نهاية دوام)",
+    "en": "Eid al-Fitr break begins (end of working day)",
+    "start": "2027-02-18",
+    "end": "2027-02-18",
+    "page": 2
+  },
+  {
+    "id": "founding",
+    "ar": "إجازة يوم التأسيس",
+    "en": "Founding Day holiday",
+    "start": "2027-02-21",
+    "end": "2027-02-22",
+    "page": 2
+  },
+  {
+    "id": "fitr_return",
+    "ar": "استئناف الدراسة بعد عيد الفطر",
+    "en": "Classes resume after Eid al-Fitr",
+    "start": "2027-03-14",
+    "end": "2027-03-14",
+    "page": 2
+  },
+  {
+    "id": "withdraw2",
+    "ar": "آخر موعد للاعتذار عن الفصل الثاني أو مقرر",
+    "en": "Second-semester/course withdrawal deadline",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "page": 2
+  },
+  {
+    "id": "adha",
+    "ar": "بداية إجازة عيد الأضحى (نهاية دوام)",
+    "en": "Eid al-Adha break begins (end of working day)",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "page": 2
+  },
+  {
+    "id": "adha_return",
+    "ar": "استئناف الدراسة بعد عيد الأضحى",
+    "en": "Classes resume after Eid al-Adha",
+    "start": "2027-05-23",
+    "end": "2027-05-23",
+    "page": 2
+  },
+  {
+    "id": "early_next",
+    "ar": "التسجيل المبكر للفصل الأول 1449هـ",
+    "en": "Early registration for first semester 1449 AH",
+    "start": "2027-05-30",
+    "end": "2027-06-22",
+    "page": 2
+  },
+  {
+    "id": "prep2",
+    "ar": "بداية اختبارات مقررات الإعداد العام للفصل الثاني",
+    "en": "Second-semester general preparation exams begin",
+    "start": "2027-06-01",
+    "end": "2027-06-01",
+    "page": 2
+  },
+  {
+    "id": "final2",
+    "ar": "الاختبارات النهائية للفصل الثاني",
+    "en": "Second-semester final exams",
+    "start": "2027-06-06",
+    "end": "2027-06-22",
+    "page": 2
+  },
+  {
+    "id": "year_end",
+    "ar": "بداية إجازة نهاية العام (نهاية دوام)",
+    "en": "End-of-year break begins (end of working day)",
+    "start": "2027-06-22",
+    "end": "2027-06-22",
+    "page": 2
+  },
+  {
+    "id": "transfer_next",
+    "ar": "استقبال طلبات التحويل الداخلي والخارجي",
+    "en": "Internal and external transfer applications",
+    "start": "2027-07-05",
+    "end": "2027-07-12",
+    "page": 2
+  },
+  {
+    "id": "faculty_next",
+    "ar": "عودة هيئة التدريس 1449هـ",
+    "en": "Faculty return 1449 AH",
+    "start": "2027-08-22",
+    "end": "2027-08-22",
+    "page": 2
+  },
+  {
+    "id": "term_next",
+    "ar": "بداية الدراسة 1449هـ",
+    "en": "Academic year 1449 AH begins",
+    "start": "2027-08-22",
+    "end": "2027-08-22",
+    "page": 2
+  }
+]

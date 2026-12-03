@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "كيف اقدر اضيف ماده في الجدول؟",
+    "expected_topic_id": 1,
+    "lang": "ar"
+  },
+  {
+    "id": 2,
+    "question": "How can I check my final grades?",
+    "expected_topic_id": 2,
+    "lang": "en"
+  },
+  {
+    "id": 3,
+    "question": "وش يسوي التخصص في باحة؟",
+    "expected_topic_id": null,
+    "lang": "out-of-scope"
+  },
+  {
+    "id": 4,
+    "question": "متى تظهر نَتَائِج الاختبار؟",
+    "expected_topic_id": 2,
+    "lang": "ar"
+  },
+  {
+    "id": 5,
+    "question": "هل أقدر أقدم عُذر؟",
+    "expected_topic_id": 3,
+    "lang": "ar"
+  },
+  {
+    "id": 6,
+    "question": "وين أسجل في التّدريب التعاوني؟",
+    "expected_topic_id": 4,
+    "lang": "ar"
+  },
+  {
+    "id": 7,
+    "question": "كيف أتواصل مع مُرشدي؟",
+    "expected_topic_id": 5,
+    "lang": "ar"
+  },
+  {
+    "id": 8,
+    "question": "ليش تأخرت المكافأة؟",
+    "expected_topic_id": 6,
+    "lang": "ar"
+  },
+  {
+    "id": 9,
+    "question": "ما يفتح معي البلاك بورد!",
+    "expected_topic_id": 7,
+    "lang": "ar"
+  },
+  {
+    "id": 10,
+    "question": "أحتاج إفادة تثبت أني طالب.",
+    "expected_topic_id": 8,
+    "lang": "ar"
+  },
+  {
+    "id": 11,
+    "question": "How do I REGISTER?",
+    "expected_topic_id": 1,
+    "lang": "en"
+  },
+  {
+    "id": 12,
+    "question": "Where can I view my ATTENDANCE?",
+    "expected_topic_id": 3,
+    "lang": "en"
+  },
+  {
+    "id": 13,
+    "question": "How do I apply for an Internship?",
+    "expected_topic_id": 4,
+    "lang": "en"
+  },
+  {
+    "id": 14,
+    "question": "Who is my academic advisor?",
+    "expected_topic_id": 5,
+    "lang": "en"
+  },
+  {
+    "id": 15,
+    "question": "When is the stipend paid?",
+    "expected_topic_id": 6,
+    "lang": "en"
+  },
+  {
+    "id": 16,
+    "question": "I cannot access BLACKBOARD.",
+    "expected_topic_id": 7,
+    "lang": "en"
+  },
+  {
+    "id": 17,
+    "question": "Where can I get a transcript?",
+    "expected_topic_id": 8,
+    "lang": "en"
+  },
+  {
+    "id": 18,
+    "question": "كيف أطبخ الأرز؟",
+    "expected_topic_id": null,
+    "lang": "out-of-scope"
+  },
+  {
+    "id": 19,
+    "question": "What is the weather tomorrow?",
+    "expected_topic_id": null,
+    "lang": "out-of-scope"
+  },
+  {
+    "id": 20,
+    "question": "How do I repair my car?",
+    "expected_topic_id": null,
+    "lang": "out-of-scope"
+  }
+]

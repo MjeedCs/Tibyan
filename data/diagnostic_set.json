@@ -1,0 +1,284 @@
+[
+  {
+    "id": 1,
+    "question": "تَسْجِيل؟",
+    "expected_topic_id": 1,
+    "lang": "ar"
+  },
+  {
+    "id": 2,
+    "question": "إضافة؟",
+    "expected_topic_id": 1,
+    "lang": "ar"
+  },
+  {
+    "id": 3,
+    "question": "REGISTER!",
+    "expected_topic_id": 1,
+    "lang": "en"
+  },
+  {
+    "id": 4,
+    "question": "Can I DROP?",
+    "expected_topic_id": 1,
+    "lang": "en"
+  },
+  {
+    "id": 5,
+    "question": "دَرَجَات؟",
+    "expected_topic_id": 2,
+    "lang": "ar"
+  },
+  {
+    "id": 6,
+    "question": "نَتِيجَة؟",
+    "expected_topic_id": 2,
+    "lang": "ar"
+  },
+  {
+    "id": 7,
+    "question": "EXAMS!",
+    "expected_topic_id": 2,
+    "lang": "en"
+  },
+  {
+    "id": 8,
+    "question": "GPA?",
+    "expected_topic_id": 2,
+    "lang": "en"
+  },
+  {
+    "id": 9,
+    "question": "غِيَاب؟",
+    "expected_topic_id": 3,
+    "lang": "ar"
+  },
+  {
+    "id": 10,
+    "question": "حِرْمَان؟",
+    "expected_topic_id": 3,
+    "lang": "ar"
+  },
+  {
+    "id": 11,
+    "question": "ABSENCE?",
+    "expected_topic_id": 3,
+    "lang": "en"
+  },
+  {
+    "id": 12,
+    "question": "ATTENDANCE!",
+    "expected_topic_id": 3,
+    "lang": "en"
+  },
+  {
+    "id": 13,
+    "question": "تَدْرِيب؟",
+    "expected_topic_id": 4,
+    "lang": "ar"
+  },
+  {
+    "id": 14,
+    "question": "تَخَرُّج؟",
+    "expected_topic_id": 4,
+    "lang": "ar"
+  },
+  {
+    "id": 15,
+    "question": "INTERNSHIP!",
+    "expected_topic_id": 4,
+    "lang": "en"
+  },
+  {
+    "id": 16,
+    "question": "CO-OP?",
+    "expected_topic_id": 4,
+    "lang": "en"
+  },
+  {
+    "id": 17,
+    "question": "مُرْشِد؟",
+    "expected_topic_id": 5,
+    "lang": "ar"
+  },
+  {
+    "id": 18,
+    "question": "إرشاد؟",
+    "expected_topic_id": 5,
+    "lang": "ar"
+  },
+  {
+    "id": 19,
+    "question": "ADVISER?",
+    "expected_topic_id": 5,
+    "lang": "en"
+  },
+  {
+    "id": 20,
+    "question": "STUDY PLAN!",
+    "expected_topic_id": 5,
+    "lang": "en"
+  },
+  {
+    "id": 21,
+    "question": "مُكَافَأَة؟",
+    "expected_topic_id": 6,
+    "lang": "ar"
+  },
+  {
+    "id": 22,
+    "question": "آيبان؟",
+    "expected_topic_id": 6,
+    "lang": "ar"
+  },
+  {
+    "id": 23,
+    "question": "STIPENDS!",
+    "expected_topic_id": 6,
+    "lang": "en"
+  },
+  {
+    "id": 24,
+    "question": "IBAN?",
+    "expected_topic_id": 6,
+    "lang": "en"
+  },
+  {
+    "id": 25,
+    "question": "بِلَاك بُورْد؟",
+    "expected_topic_id": 7,
+    "lang": "ar"
+  },
+  {
+    "id": 26,
+    "question": "وَاجِب؟",
+    "expected_topic_id": 7,
+    "lang": "ar"
+  },
+  {
+    "id": 27,
+    "question": "E-learning?",
+    "expected_topic_id": 7,
+    "lang": "en"
+  },
+  {
+    "id": 28,
+    "question": "LMS!",
+    "expected_topic_id": 7,
+    "lang": "en"
+  },
+  {
+    "id": 29,
+    "question": "إِفَادَة؟",
+    "expected_topic_id": 8,
+    "lang": "ar"
+  },
+  {
+    "id": 30,
+    "question": "وَثَائِق؟",
+    "expected_topic_id": 8,
+    "lang": "ar"
+  },
+  {
+    "id": 31,
+    "question": "CERTIFICATE?",
+    "expected_topic_id": 8,
+    "lang": "en"
+  },
+  {
+    "id": 32,
+    "question": "TRANSCRIPT!",
+    "expected_topic_id": 8,
+    "lang": "en"
+  },
+  {
+    "id": 33,
+    "question": "كيف أطبخ مادة غذائية؟",
+    "expected_topic_id": null,
+    "lang": "ar"
+  },
+  {
+    "id": 34,
+    "question": "Is this a school project for my child?",
+    "expected_topic_id": null,
+    "lang": "en"
+  },
+  {
+    "id": 35,
+    "question": "هل الجامعة قريبة من البحر؟",
+    "expected_topic_id": null,
+    "lang": "ar"
+  },
+  {
+    "id": 36,
+    "question": "What is the capital of France?",
+    "expected_topic_id": null,
+    "lang": "en"
+  },
+  {
+    "id": 37,
+    "question": "أريد تغيير تخصصي",
+    "expected_topic_id": null,
+    "lang": "ar"
+  },
+  {
+    "id": 38,
+    "question": "How do I get a parking permit?",
+    "expected_topic_id": null,
+    "lang": "en"
+  },
+  {
+    "id": 39,
+    "question": "هل أستطيع تقديم طلب استرحام؟",
+    "expected_topic_id": null,
+    "lang": "ar"
+  },
+  {
+    "id": 40,
+    "question": "What is the cafeteria menu?",
+    "expected_topic_id": null,
+    "lang": "en"
+  },
+  {
+    "id": 41,
+    "question": "متى تنزل فلوسي الشهرية؟",
+    "expected_topic_id": 6,
+    "lang": "ar"
+  },
+  {
+    "id": 42,
+    "question": "Where can I get proof that I study here?",
+    "expected_topic_id": 8,
+    "lang": "en"
+  },
+  {
+    "id": 43,
+    "question": "كيف أعرف كم يوم ما حضرت؟",
+    "expected_topic_id": 3,
+    "lang": "ar"
+  },
+  {
+    "id": 44,
+    "question": "Where can I see my marks",
+    "expected_topic_id": 2,
+    "lang": "en"
+  },
+  {
+    "id": 45,
+    "question": "وين ألقى جدول",
+    "expected_topic_id": 1,
+    "lang": "ar"
+  },
+  {
+    "id": 46,
+    "question": "What about course registration",
+    "expected_topic_id": 1,
+    "lang": "en"
+  },
+  {
+    "id": 47,
+    "question": "هل أقدر أغير موعد اختبار بسبب غياب؟",
+    "expected_topic_id": null,
+    "lang": "ar"
+  }
+]

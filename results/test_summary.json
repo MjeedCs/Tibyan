@@ -1,0 +1,20 @@
+{
+  "dataset": "test_set.json",
+  "questions": 20,
+  "methods": {
+    "baseline": {
+      "correct": 7,
+      "accuracy": 0.35,
+      "errors": 13,
+      "error_types": {
+        "missed_keyword": 13
+      }
+    },
+    "tibyan": {
+      "correct": 20,
+      "accuracy": 1.0,
+      "errors": 0,
+      "error_types": {}
+    }
+  }
+}

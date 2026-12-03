@@ -1,0 +1,257 @@
+{
+  "reg": {
+    "url": "https://bu.edu.sa/documents/170723/0/Study%2Band%2BExam%2BRegulations%2B-%2BAl%2BBaha%2BUniversity.pdf/b775e8b0-3045-3004-4ac6-4a6f96f52c6e?t=1725359814176",
+    "ar": "لائحة الدراسة والاختبارات وقواعدها التنفيذية – 1444هـ (2022)",
+    "en": "BU Study and Examination Regulations, 1444 AH (2022)"
+  },
+  "guide": {
+    "url": "https://bu.edu.sa/documents/156447/0/%D8%AF%D9%84%D9%8A%D9%84%2B%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8.pdf/a02b6104-2a02-25b9-0f89-d7e6cfa1ddf0?t=1715366429355",
+    "ar": "دليل الطالب – جامعة الباحة",
+    "en": "BU student guide"
+  },
+  "cal": {
+    "url": "https://laamea.com/calendar/bu",
+    "ar": "لامع – تقويم غير رسمي، آخر تحديث منشور 11 سبتمبر 2026",
+    "en": "Laamea – unofficial calendar, published update 11 Sep 2026"
+  },
+  "news": {
+    "url": "https://www.al-madina.com/ampArticle/1004822",
+    "ar": "صحيفة المدينة – تقرير عن المكافآت الجامعية لعام 1448هـ (غير رسمي)",
+    "en": "Al Madina – 1448 AH university stipend report (unofficial)"
+  },
+  "train": {
+    "url": "https://bu.edu.sa/documents/157495/0/%D8%AF%D9%84%D9%8A%D9%84%2B%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%2B%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%2B%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%2B%D9%86%D8%B8%D9%85%2B%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%2B%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9.pdf/d495b5c8-07db-1fa4-d1b1-64910e1c4e92?t=1721637911829",
+    "ar": "دليل التدريب التعاوني لبرنامج نظم المعلومات الإدارية فقط",
+    "en": "BU MIS cooperative training guide (MIS only)"
+  },
+  "spa": {
+    "url": "https://www.spa.gov.sa/N2229065",
+    "ar": "واس – قرار التحول إلى فصلين بدءًا من 1447هـ",
+    "en": "SPA – BU two-semester decision starting 1447 AH"
+  },
+  "stipend_history": {
+    "url": "https://www.alwatan.com.sa/ampArticle/379608",
+    "ar": "الوطن – تقرير تاريخي عن صرف مكافآت طلاب الامتياز (2018)",
+    "en": "Al Watan – historical report on internship stipends (2018)"
+  },
+  "sama": {
+    "url": "https://rulebook.sama.gov.sa/en/printed-iban-account-formats",
+    "ar": "البنك المركزي السعودي – صيغة الآيبان المطبوعة",
+    "en": "Saudi Central Bank – printed IBAN format"
+  },
+  "w_calendar": {
+    "url": "https://t.me/BahaUniversity_Guide/1397",
+    "ar": "ومضة (قناة تطوعية) – نشر ملف تقويم 1448هـ",
+    "en": "Wamda (volunteer channel) – 1448 AH calendar attachment announcement"
+  },
+  "w_registration": {
+    "url": "https://t.me/BahaUniversity_Guide/1411",
+    "ar": "ومضة (قناة تطوعية) – التسجيل الذاتي للفصل الأول 1448هـ",
+    "en": "Wamda (volunteer channel) – First-semester undergraduate and intermediate diploma registration"
+  },
+  "w_services": {
+    "url": "https://t.me/BahaUniversity_Guide/1377",
+    "ar": "ومضة (قناة تطوعية) – خدمات التسجيل والخطة ورقم CRN للعام 1448هـ",
+    "en": "Wamda (volunteer channel) – Registration, degree audit and CRN services for 1448 AH"
+  },
+  "w_transfer": {
+    "url": "https://t.me/BahaUniversity_Guide/1392",
+    "ar": "ومضة (قناة تطوعية) – نشر دليل التحويل 1448هـ",
+    "en": "Wamda (volunteer channel) – 1448 AH transfer guide attachment announcement"
+  },
+  "w_transfer_result": {
+    "url": "https://t.me/BahaUniversity_Guide/1401",
+    "ar": "ومضة (قناة تطوعية) – مسار عرض نتيجة التحويل في بنر",
+    "en": "Wamda (volunteer channel) – Transfer result navigation in Banner"
+  },
+  "w_blackboard": {
+    "url": "https://t.me/BahaUniversity_Guide/1408",
+    "ar": "ومضة (قناة تطوعية) – إرشادات المستجدين والبريد والبلاك بورد 2026",
+    "en": "Wamda (volunteer channel) – New student email and Blackboard guidance, 2026"
+  },
+  "w_credentials": {
+    "url": "https://t.me/BahaUniversity_Guide/1407",
+    "ar": "ومضة (قناة تطوعية) – بيانات الدخول للمستجدين 2026",
+    "en": "Wamda (volunteer channel) – New student credentials guidance, 2026"
+  },
+  "w_postgrad": {
+    "url": "https://t.me/BahaUniversity_Guide/1416",
+    "ar": "ومضة (قناة تطوعية) – تمديد تسجيل الدراسات العليا للفصل الأول 1448هـ",
+    "en": "Wamda (volunteer channel) – First-semester postgraduate registration extension"
+  },
+  "w_gpa": {
+    "url": "https://t.me/BahaUniversity_Guide/1386",
+    "ar": "ومضة (قناة تطوعية) – عرض المعدل عبر السجل الأكاديمي",
+    "en": "Wamda (volunteer channel) – GPA via academic transcript"
+  },
+  "w_excellence": {
+    "url": "https://t.me/BahaUniversity_Guide/1458",
+    "ar": "ومضة (قناة تطوعية) – إفادة طلابية عن بدء صرف مكافأة التفوق في خريف 2026",
+    "en": "Wamda (volunteer channel) – Community report of excellence stipend payments in autumn 2026"
+  },
+  "w_placement": {
+    "url": "https://t.me/BahaUniversity_Guide/1418",
+    "ar": "ومضة (قناة تطوعية) – إعلان اختبار تحديد مستوى الإنجليزية للعام 1448هـ",
+    "en": "Wamda (volunteer channel) – 1448 AH English placement test announcement"
+  },
+  "bu_calendar_1448": {
+    "url": "https://t.me/BahaUniversity_Guide/1397",
+    "ar": "تقويم عمادة القبول والتسجيل 1448هـ (ملف الجامعة، منشور عبر ومضة)",
+    "en": "BU Deanship academic calendar 1448 AH (university PDF, reposted by Wamda)"
+  },
+  "bu_transfer_1448": {
+    "url": "https://t.me/BahaUniversity_Guide/1392",
+    "ar": "دليل التحويل الداخلي والخارجي 1448هـ (ملف الجامعة، منشور عبر ومضة)",
+    "en": "BU internal and external transfer guide 1448 AH (university PDF, reposted by Wamda)"
+  },
+  "finance41": {
+    "url": "https://that.com.sa/r/6AFFD5BG49/source",
+    "ar": "اللائحة المالية للجامعات، المادة 41 (نسخة نصية من طبعة 1443هـ)",
+    "en": "University financial regulations, Article 41 (text reproduction of 1443 AH edition)"
+  },
+  "cua_index": {
+    "url": "https://www.cua.gov.sa/regulations-and-regulations/",
+    "ar": "مجلس شؤون الجامعات – فهرس اللوائح الرسمية",
+    "en": "Council of Universities Affairs – official regulations index"
+  },
+  "fund": {
+    "url": "https://uqu.edu.sa/App/Regulations/1487",
+    "ar": "اللائحة المنظمة لصناديق الطلبة – منشورة بجامعة أم القرى",
+    "en": "Student funds regulation – published by Umm Al-Qura University"
+  },
+  "w_stipend": {
+    "url": "https://t.me/s/BahaUniversity_Guide?after=94",
+    "ar": "ومضة – الموعد المعتاد للمكافأة (منشور قديم)",
+    "en": "Wamda – historical usual stipend date"
+  },
+  "w_eligibility": {
+    "url": "https://t.me/s/BahaUniversity_Guide/238",
+    "ar": "ومضة – شروط الصرف المتداولة (1442هـ)",
+    "en": "Wamda – historical stipend conditions (1442 AH)"
+  },
+  "training_policy": {
+    "url": "https://www.cua.gov.sa/wp-content/uploads/2025/11/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8.pdf",
+    "ar": "مجلس شؤون الجامعات – سياسة التدريب التعاوني، نوفمبر 2025",
+    "en": "Council of Universities Affairs – cooperative training policy, November 2025"
+  },
+  "freshman": {
+    "url": "https://fliphtml5.com/axruij/yftq/",
+    "ar": "دليل المستجد لكلية الحاسبات 2026 (نسخة منشورة على منصة خارجية)",
+    "en": "Computing college freshman guide 2026 (externally hosted copy)"
+  },
+  "w15_restrictions": {
+    "url": "https://t.me/BahaUniversity_Guide/1253",
+    "ar": "ومضة – شرح قيود التسجيل (1447هـ)",
+    "en": "Wamda – Registration restrictions (1447 AH)"
+  },
+  "w15_iban": {
+    "url": "https://t.me/BahaUniversity_Guide/1244",
+    "ar": "ومضة – تصحيح الآيبان للمستجدين (1447هـ)",
+    "en": "Wamda – IBAN correction (1447 AH)"
+  },
+  "w15_credentials": {
+    "url": "https://t.me/BahaUniversity_Guide/1241",
+    "ar": "ومضة – بيانات دخول المستجدين (1447هـ)",
+    "en": "Wamda – New student credentials (1447 AH)"
+  },
+  "w15_fresh": {
+    "url": "https://t.me/BahaUniversity_Guide/1242",
+    "ar": "ومضة – تهيئة المستجدين (1447هـ)",
+    "en": "Wamda – New student orientation (1447 AH)"
+  },
+  "w15_schedule": {
+    "url": "https://t.me/BahaUniversity_Guide/1257",
+    "ar": "ومضة – طباعة جدول المستجدين (1447هـ)",
+    "en": "Wamda – New student timetable (1447 AH)"
+  },
+  "w15_withdraw": {
+    "url": "https://t.me/BahaUniversity_Guide/1258",
+    "ar": "ومضة – مسار طلب الاعتذار (1447هـ)",
+    "en": "Wamda – Withdrawal menu (1447 AH)"
+  },
+  "w15_rewards": {
+    "url": "https://t.me/BahaUniversity_Guide/237",
+    "ar": "ومضة – أرشيف شروط المكافآت والتواصل (1442هـ)",
+    "en": "Wamda – Archived stipend eligibility and contact (1442 AH)"
+  },
+  "w15_office": {
+    "url": "https://t.me/BahaUniversity_Guide/232",
+    "ar": "ومضة – دليل أوفيس (أرشيف 1442هـ)",
+    "en": "Wamda – Office guide (1442 AH archive)"
+  },
+  "w15_advisor": {
+    "url": "https://t.me/BahaUniversity_Guide/206",
+    "ar": "ومضة – مسار معرفة المرشد (أرشيف 1442هـ)",
+    "en": "Wamda – Advisor menu (1442 AH archive)"
+  },
+  "w15_registration": {
+    "url": "https://t.me/BahaUniversity_Guide/208",
+    "ar": "ومضة – طريقتا التسجيل (أرشيف 1442هـ)",
+    "en": "Wamda – Registration methods (1442 AH archive)"
+  },
+  "w15_after_transfer": {
+    "url": "https://t.me/BahaUniversity_Guide/209",
+    "ar": "ومضة – الإجراءات بعد قبول التحويل (أرشيف 1442هـ)",
+    "en": "Wamda – After transfer acceptance (1442 AH archive)"
+  },
+  "w15_transfer_status": {
+    "url": "https://t.me/BahaUniversity_Guide/199",
+    "ar": "ومضة – حالات معاملة التحويل (أرشيف 1442هـ)",
+    "en": "Wamda – Transfer status (1442 AH archive)"
+  },
+  "w15_readmission": {
+    "url": "https://t.me/BahaUniversity_Guide/202",
+    "ar": "ومضة – مسار طلب إعادة القيد (أرشيف 1442هـ)",
+    "en": "Wamda – Readmission menu (1442 AH archive)"
+  },
+  "w15_extra": {
+    "url": "https://t.me/BahaUniversity_Guide/205",
+    "ar": "ومضة – طلب فرصة إضافية (أرشيف 1442هـ)",
+    "en": "Wamda – Extra opportunity (1442 AH archive)"
+  },
+  "w15_difference": {
+    "url": "https://t.me/BahaUniversity_Guide/28",
+    "ar": "ومضة – الفرق بين التأجيل والاعتذار (أرشيف قديم)",
+    "en": "Wamda – Postponement vs withdrawal (older archive)"
+  },
+  "w15_transport": {
+    "url": "https://t.me/BahaUniversity_Guide/1254",
+    "ar": "ومضة – النقل الجامعي للطالبات (1447هـ)",
+    "en": "Wamda – Student transport for women (1447 AH)"
+  },
+  "w15_email_setup": {
+    "url": "https://t.me/BahaUniversity_Guide/239",
+    "ar": "ومضة – تهيئة البريد ورافد (أرشيف 1442هـ)",
+    "en": "Wamda – Email and Rafid setup (1442 AH archive)"
+  },
+  "w15_email_format": {
+    "url": "https://t.me/BahaUniversity_Guide/217",
+    "ar": "ومضة – صيغة البريد الجامعي (أرشيف 1442هـ)",
+    "en": "Wamda – Student email format (1442 AH archive)"
+  },
+  "w15_postpone": {
+    "url": "https://t.me/BahaUniversity_Guide/221",
+    "ar": "ومضة – مسار طلب التأجيل (أرشيف 1442هـ)",
+    "en": "Wamda – Postponement menu (1442 AH archive)"
+  },
+  "w15_bank_menu": {
+    "url": "https://t.me/BahaUniversity_Guide/222",
+    "ar": "ومضة – مسار معلومات الحساب البنكي (أرشيف 1442هـ)",
+    "en": "Wamda – Bank account menu (1442 AH archive)"
+  },
+  "bu_transfer_1447_upload": {
+    "url": "",
+    "ar": "دليل التحويل 1447هـ – الملف المرفق (مصدر تاريخي؛ الصفحات 8–17)",
+    "en": "1447 AH transfer guide – supplied PDF (historical, PDF pp. 8–17)"
+  },
+  "bu_advising_warning": {
+    "url": "https://bu.edu.sa/documents/155650/0/%D8%AF%D9%84%D9%8A%D9%84%2B%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%2B%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87%2B%D9%88%D8%A7%D9%84%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF.pdf/bb26e574-2d83-c303-3de5-20591dbbd483?t=1647965217247#page=23",
+    "ar": "جامعة الباحة – دليل خدمات التوجيه والإرشاد، الإنذارات الأكاديمية، ص22 (ترقيم الدليل)",
+    "en": "BU academic advising guide, academic warnings, printed p.22"
+  },
+  "w_excellence_archive": {
+    "url": "https://t.me/s/BahaUniversity_Guide?before=386",
+    "ar": "ومضة – إفادة أرشيفية عن شروط مكافأة التفوق",
+    "en": "Wamda – historical excellence award criteria"
+  }
+}

@@ -1,0 +1,44 @@
+﻿method,id,question,language,expected_topic_id,predicted_topic_id,correct,error_type,reason,score,matched_keywords,answer
+baseline,33,كيف أطبخ مادة غذائية؟,ar,,1,False,false_positive,matched,1,,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+baseline,34,Is this a school project for my child?,en,,4,False,false_positive,matched,1,,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+baseline,47,هل أقدر أغير موعد اختبار بسبب غياب؟,ar,,2,False,false_positive,matched,1,,يمكنك مراجعة درجاتك ونتائج الاختبارات والمعدل في البوابة الأكاديمية بعد اعتماد النتائج. للاستفسار عن التظلم، راجع القسم المختص.
+tibyan,33,كيف أطبخ مادة غذائية؟,ar,,1,False,false_positive,matched,1,ماده,تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.
+tibyan,34,Is this a school project for my child?,en,,4,False,false_positive,matched,1,project,"Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+baseline,1,تَسْجِيل؟,ar,1,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,2,إضافة؟,ar,1,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,3,REGISTER!,en,1,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,4,Can I DROP?,en,1,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,5,دَرَجَات؟,ar,2,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,6,نَتِيجَة؟,ar,2,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,7,EXAMS!,en,2,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,8,GPA?,en,2,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,9,غِيَاب؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,10,حِرْمَان؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,11,ABSENCE?,en,3,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,12,ATTENDANCE!,en,3,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,13,تَدْرِيب؟,ar,4,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,14,تَخَرُّج؟,ar,4,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,15,INTERNSHIP!,en,4,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,16,CO-OP?,en,4,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,17,مُرْشِد؟,ar,5,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,18,إرشاد؟,ar,5,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,19,ADVISER?,en,5,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,20,STUDY PLAN!,en,5,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,21,مُكَافَأَة؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,22,آيبان؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,23,STIPENDS!,en,6,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,24,IBAN?,en,6,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,25,بِلَاك بُورْد؟,ar,7,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,26,وَاجِب؟,ar,7,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,27,E-learning?,en,7,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,28,LMS!,en,7,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,29,إِفَادَة؟,ar,8,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,30,وَثَائِق؟,ar,8,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,31,CERTIFICATE?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,32,TRANSCRIPT!,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,41,متى تنزل فلوسي الشهرية؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+baseline,42,Where can I get proof that I study here?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+baseline,43,كيف أعرف كم يوم ما حضرت؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,41,متى تنزل فلوسي الشهرية؟,ar,6,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.
+tibyan,42,Where can I get proof that I study here?,en,8,,False,missed_keyword,no_keyword,0,,"Sorry, I could not find a suitable answer. Please rephrase your question or ask about a supported academic service."
+tibyan,43,كيف أعرف كم يوم ما حضرت؟,ar,3,,False,missed_keyword,no_keyword,0,,عذراً، لم أجد إجابة مناسبة. أعد صياغة سؤالك أو اسأل عن إحدى الخدمات الأكاديمية المدعومة.

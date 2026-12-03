@@ -1,0 +1,261 @@
+[
+  {
+    "topic_id": 1,
+    "topic_name_ar": "التسجيل والإضافة والتأجيل",
+    "topic_name_en": "Registration & Course Add/Drop",
+    "keywords_ar": [
+      "تسجيل",
+      "اضافة",
+      "حذف",
+      "تأجيل",
+      "جدول",
+      "مقررات",
+      "انزل",
+      "اضيف",
+      "احذف",
+      "شعب",
+      "اسجل",
+      "مادة",
+      "المادة",
+      "المقررات",
+      "الجدول",
+      "اضافة مقرر",
+      "تسجيل المقررات",
+      "الجدول الدراسي"
+    ],
+    "keywords_en": [
+      "register",
+      "registration",
+      "add",
+      "drop",
+      "postpone",
+      "schedule",
+      "courses",
+      "course registration",
+      "section",
+      "withdraw",
+      "add a course",
+      "drop a course"
+    ],
+    "answer_ar": "تسجيل المقررات والحذف والإضافة يتم عبر البوابة الأكاديمية خلال المواعيد المحددة. راجع التقويم الأكاديمي أو المرشد للتأكد من إجراءات التأجيل.",
+    "answer_en": "Use the academic portal to register, add or drop courses during the announced period. Check the academic calendar or your advisor for postponement procedures."
+  },
+  {
+    "topic_id": 2,
+    "topic_name_ar": "الاختبارات والنتائج",
+    "topic_name_en": "Exams & Grades",
+    "keywords_ar": [
+      "اختبار",
+      "اختبارات",
+      "امتحان",
+      "درجات",
+      "نتيجة",
+      "معدل",
+      "فاينل",
+      "ميد",
+      "درجة",
+      "نتائج",
+      "تظلم",
+      "الاختبارات",
+      "الدرجات",
+      "المعدل",
+      "النتائج",
+      "الاختبار",
+      "المعدل التراكمي"
+    ],
+    "keywords_en": [
+      "exam",
+      "exams",
+      "test",
+      "grades",
+      "marks",
+      "gpa",
+      "results",
+      "midterm",
+      "final",
+      "score",
+      "grade",
+      "grade appeal"
+    ],
+    "answer_ar": "يمكنك مراجعة درجاتك ونتائج الاختبارات والمعدل في البوابة الأكاديمية بعد اعتماد النتائج. للاستفسار عن التظلم، راجع القسم المختص.",
+    "answer_en": "Check grades, exam results and GPA in the academic portal once results are published. Contact your department about grade appeals."
+  },
+  {
+    "topic_id": 3,
+    "topic_name_ar": "الحرمان والغياب",
+    "topic_name_en": "Absence & Denial",
+    "keywords_ar": [
+      "غياب",
+      "حرمان",
+      "اعتذار",
+      "نسبة الغياب",
+      "عذر",
+      "غبت",
+      "محروق",
+      "اعذار",
+      "الغياب",
+      "الحرمان",
+      "العذر",
+      "حضور",
+      "الحضور",
+      "عذر طبي"
+    ],
+    "keywords_en": [
+      "absence",
+      "absent",
+      "denial",
+      "warning",
+      "excuse",
+      "attendance",
+      "denied",
+      "medical excuse",
+      "absence limit",
+      "missed class"
+    ],
+    "answer_ar": "راجع سجل الحضور وأبلغ مدرس المقرر عند الغياب. تحقق من لائحة الدراسة والاختبارات لمعرفة حد الغياب وإجراءات تقديم الأعذار والحرمان.",
+    "answer_en": "Review your attendance record and inform your instructor if you are absent. Check the current study and examination regulations for absence limits, excuses and course denial."
+  },
+  {
+    "topic_id": 4,
+    "topic_name_ar": "مشروع التخرج والتدريب",
+    "topic_name_en": "Graduation Project & Internship",
+    "keywords_ar": [
+      "مشروع",
+      "تخرج",
+      "تدريب",
+      "تعاوني",
+      "مشروع التخرج",
+      "مشروعي",
+      "التدريب",
+      "التخرج",
+      "التدريب التعاوني",
+      "تدريب ميداني"
+    ],
+    "keywords_en": [
+      "project",
+      "graduation",
+      "internship",
+      "coop",
+      "co op",
+      "senior project",
+      "training",
+      "field training",
+      "cooperative training"
+    ],
+    "answer_ar": "راجع القسم لمعرفة شروط تسجيل مشروع التخرج أو التدريب التعاوني والساعات المطلوبة ومواعيد التقديم.",
+    "answer_en": "Contact your department for graduation project or cooperative training prerequisites, credit requirements and application dates."
+  },
+  {
+    "topic_id": 5,
+    "topic_name_ar": "الإرشاد الأكاديمي",
+    "topic_name_en": "Academic Advising",
+    "keywords_ar": [
+      "مرشد",
+      "المرشد",
+      "مرشدي",
+      "ارشاد",
+      "الارشاد",
+      "خطة دراسية",
+      "الخطة الدراسية",
+      "مرشد اكاديمي",
+      "المرشد الاكاديمي"
+    ],
+    "keywords_en": [
+      "advisor",
+      "adviser",
+      "advising",
+      "academic advisor",
+      "study plan",
+      "academic advising"
+    ],
+    "answer_ar": "تواصل مع المرشد الأكاديمي المعين لك أو منسق الإرشاد في القسم لمراجعة خطتك الدراسية واختيار المقررات.",
+    "answer_en": "Contact your assigned academic advisor or departmental advising coordinator for help with your study plan and course choices."
+  },
+  {
+    "topic_id": 6,
+    "topic_name_ar": "المكافآت الطلابية",
+    "topic_name_en": "Student Stipends",
+    "keywords_ar": [
+      "مكافاة",
+      "المكافاة",
+      "مكافآت",
+      "المكافات",
+      "مكافاتي",
+      "اعانة",
+      "ايداع المكافاة",
+      "ايبان",
+      "الايبان"
+    ],
+    "keywords_en": [
+      "stipend",
+      "stipends",
+      "allowance",
+      "student allowance",
+      "student stipend",
+      "iban",
+      "financial aid"
+    ],
+    "answer_ar": "راجع قسم المكافآت أو الخدمات الطلابية للتحقق من حالة المكافأة واستحقاقها وتحديث بيانات الحساب البنكي.",
+    "answer_en": "Contact student financial services to check stipend status, eligibility and bank account details."
+  },
+  {
+    "topic_id": 7,
+    "topic_name_ar": "البلاك بورد والتعليم الإلكتروني",
+    "topic_name_en": "Blackboard & E-learning",
+    "keywords_ar": [
+      "بلاك بورد",
+      "بلاكبورد",
+      "البلاك بورد",
+      "البلاكبورد",
+      "تعليم الكتروني",
+      "التعليم الالكتروني",
+      "محاضرة افتراضية",
+      "واجب",
+      "الواجب",
+      "واجبات",
+      "منصة التعلم"
+    ],
+    "keywords_en": [
+      "blackboard",
+      "e learning",
+      "elearning",
+      "assignment",
+      "assignments",
+      "virtual class",
+      "learning platform",
+      "lms"
+    ],
+    "answer_ar": "استخدم منصة التعلم المعتمدة للوصول إلى محتوى المقررات والواجبات والمحاضرات. عند وجود مشكلة تقنية تواصل مع الدعم الفني.",
+    "answer_en": "Use the approved learning platform to access course materials, assignments and virtual classes. Contact technical support if you encounter a technical issue."
+  },
+  {
+    "topic_id": 8,
+    "topic_name_ar": "الوثائق والسجل الأكاديمي",
+    "topic_name_en": "Documents & Academic Transcript",
+    "keywords_ar": [
+      "وثيقة",
+      "وثائق",
+      "الوثيقة",
+      "افادة",
+      "تعريف طالب",
+      "شهادة",
+      "سجل اكاديمي",
+      "السجل الاكاديمي",
+      "السجل الدراسي",
+      "كشف الدرجات",
+      "اثبات قيد"
+    ],
+    "keywords_en": [
+      "transcript",
+      "academic transcript",
+      "certificate",
+      "documents",
+      "document",
+      "enrollment letter",
+      "enrolment letter",
+      "proof of enrollment"
+    ],
+    "answer_ar": "يمكنك الاستفسار عن طلب السجل الأكاديمي أو إفادة الطالب أو الوثائق من البوابة الأكاديمية أو عمادة القبول والتسجيل.",
+    "answer_en": "Check the academic portal or contact admissions and registration to request an academic transcript, enrollment letter or other student documents."
+  }
+]
