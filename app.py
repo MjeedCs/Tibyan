@@ -33,6 +33,9 @@ if 'tibyan_language' not in st.session_state:
     st.session_state.tibyan_language = 'ar'
 if 'confirm_reset' not in st.session_state:
     st.session_state.confirm_reset = False
+if 'tibyan_scroll_request' not in st.session_state:
+    st.session_state.tibyan_scroll_request = 1
+    st.session_state.tibyan_scroll_pending = True
 
 
 def tr(ar, en):
@@ -47,12 +50,47 @@ def html(value):
     st.markdown(value, unsafe_allow_html=True)
 
 
+def request_top():
+    st.session_state.tibyan_scroll_request += 1
+    st.session_state.tibyan_scroll_pending = True
+
+
+def reset_scroll_if_requested():
+    """Reset only on entry/navigation, never during ordinary widget edits or chat."""
+    if not st.session_state.tibyan_scroll_pending:
+        return
+    st.session_state.tibyan_scroll_pending = False
+    if st.session_state.tibyan_view == 'chat':
+        return
+    # Trusted, static code only. A unique integer distinguishes navigation events.
+    # Delayed layout passes are bounded and cancel on any user interaction.
+    st.html('<!-- scroll-request:' + str(int(st.session_state.tibyan_scroll_request)) + ' -->' + """<script>
+    (() => {
+      let canceled = false;
+      const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+      const cancel = () => { canceled = true; };
+      events.forEach(e => document.addEventListener(e, cancel, {capture:true, passive:true}));
+      const reset = () => {
+        if (canceled) return;
+        document.querySelectorAll('[data-testid="stMain"], [data-testid="stAppViewContainer"], section.main').forEach(el => { el.scrollTop = 0; });
+        if (document.scrollingElement) document.scrollingElement.scrollTop = 0;
+      };
+      reset();
+      requestAnimationFrame(() => requestAnimationFrame(reset));
+      setTimeout(reset, 120);
+      setTimeout(reset, 350);
+      setTimeout(() => events.forEach(e => document.removeEventListener(e, cancel, true)), 400);
+    })();
+    </script>""", unsafe_allow_javascript=True)
+
+
 def new_chat():
     st.session_state.tibyan_messages = []
     st.session_state.tibyan_topic = None
     st.session_state.tibyan_category = None
     st.session_state.tibyan_view = 'home'
     st.session_state.confirm_reset = False
+    request_top()
 
 
 def request_reset():
@@ -70,6 +108,7 @@ def show_view(view):
     st.session_state.confirm_reset = False
     st.session_state.tibyan_view = view
     st.session_state.tibyan_category = None
+    request_top()
 
 
 def append_answer(question, result):
@@ -95,10 +134,12 @@ def ask_question(question):
 
 def select_category(topic_id):
     st.session_state.tibyan_category = topic_id
+    request_top()
 
 
 def clear_category():
     st.session_state.tibyan_category = None
+    request_top()
 
 
 def topic_label(topic):
@@ -167,6 +208,22 @@ def sidebar():
         st.caption(tr('مشروع تعليمي مستقل · جامعة الباحة', 'Independent academic project · Al-Baha University'))
 
 
+def mobile_navigation():
+    # Same callbacks as the sidebar. Unique keys, visible on compact screens.
+    with st.container(key='mobile_nav'):
+        cols = st.columns(4)
+        for col, (view, ar, en, icon) in zip(cols, [
+            ('home','الرئيسية','Home','home'),
+            ('chat','المحادثة','Chat','chat_bubble_outline'),
+            ('services','الخدمات','Services','grid_view'),
+            ('tools','الأدوات','Tools','calculate')]):
+            with col:
+                st.button(tr(ar,en), key='mobile_nav_'+view, icon=f':material/{icon}:',
+                          type='primary' if st.session_state.tibyan_view==view else 'secondary',
+                          disabled=view=='chat' and not st.session_state.tibyan_messages,
+                          use_container_width=True, on_click=show_view, args=(view,))
+
+
 def header():
     labels = {'home':tr('الرئيسية','Home'), 'chat':tr('المحادثة','Conversation'), 'services':tr('دليل الخدمات','Service directory'), 'tools':tr('الأدوات الأكاديمية','Academic tools')}
     html(f'<div class="topline ui-{direction()}" dir="{direction()}"><span class="crumb">{tr("تبيان", "Tibyan")} <span class="crumb-separator">/</span> {labels[st.session_state.tibyan_view]}</span><span class="status">{tr("مساعد أكاديمي", "Academic assistant")}</span></div>')
@@ -188,6 +245,12 @@ def topic_icon(tid):
     return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[tid]}</svg>'
 
 
+def submit_home_question():
+    query = st.session_state.get('tibyan_home_question', '')
+    if isinstance(query, str) and query.strip():
+        ask_question(query)
+
+
 def home():
     html(f'''<div class="hero" dir="{direction()}">
       <img class="hero-mark" src="{MARK_URI}" alt="Tibyan">
@@ -195,6 +258,13 @@ def home():
       <h1>{tr('كيف أقدر أساعدك اليوم؟','How can I help today?')}</h1>
       <p>{tr('اسأل عن خدماتك الجامعية بالعربية أو الإنجليزية، أو اختر أحد الأسئلة المقترحة للبدء.','Ask about student services in Arabic or English, or choose a suggested question to get started.')}</p></div>
       </div>''')
+    # A normal form near the top avoids the bottom chat widget taking focus on entry.
+    with st.container(key='home_ask'):
+        with st.form('home_question_form', clear_on_submit=True, border=False):
+            st.text_input(tr('اسأل تبيان','Ask Tibyan'), placeholder=tr('اكتب سؤالك هنا…','Type your question…'),
+                          key='tibyan_home_question', max_chars=1000)
+            st.form_submit_button(tr('إرسال السؤال','Send question'), type='primary',
+                                  use_container_width=True, on_click=submit_home_question)
     section(tr('أسئلة شائعة','Popular questions'), tr('اختر سؤالًا للبدء','Choose a question to start'))
     columns = st.columns(2)
     for idx, (intent_id, ar, en) in enumerate(QUICK_ACTIONS):
@@ -424,6 +494,7 @@ def academic_tools():
 
 sidebar()
 header()
+mobile_navigation()
 if st.session_state.tibyan_view == 'chat' and st.session_state.tibyan_messages:
     conversation()
 elif st.session_state.tibyan_view == 'services':
@@ -440,5 +511,7 @@ def submit_chat():
         ask_question(query)
 
 
-st.chat_input(tr('اكتب سؤالك هنا…', 'Type your question…'), max_chars=1000,
-              key='tibyan_chat_input', on_submit=submit_chat)
+if st.session_state.tibyan_view == 'chat':
+    st.chat_input(tr('اكتب سؤالك هنا…', 'Type your question…'), max_chars=1000,
+                  key='tibyan_chat_input', on_submit=submit_chat)
+reset_scroll_if_requested()

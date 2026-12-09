@@ -36,13 +36,16 @@ class FakeStreamlit(types.ModuleType):
         self.sidebar=nullcontext()
         self.clear()
     def clear(self):
-        self.buttons={}; self.links=[]; self.content=[]; self.downloads=[]; self.inputs=[]
+        self.buttons={}; self.links=[]; self.content=[]; self.downloads=[]; self.inputs=[]; self.scripts=[]
     def set_page_config(self,**kwargs): self.config=kwargs
     def cache_resource(self,fn): return fn
     def markdown(self,s,**kwargs):
         self.content.append(s)
         if kwargs.get('unsafe_allow_html'):
             parser=PortalParser(); parser.feed(s); self.links.extend(parser.links)
+    def html(self,s,**kwargs): self.scripts.append((s,kwargs))
+    def form(self,*args,**kwargs): return nullcontext()
+    def form_submit_button(self,label,**kwargs): return self.button(label,key="home_form_submit",**kwargs)
     def text(self,s,**kwargs): self.content.append(s)
     def caption(self,s,**kwargs): self.content.append(s)
     def divider(self): pass

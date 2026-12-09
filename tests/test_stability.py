@@ -13,10 +13,13 @@ class StabilityTests(unittest.TestCase):
         self.assertEqual(set(u for _,u in self.h.st.links),{s['url'] for s in SERVICES.values()})
         self.assertGreater(sum(u==SERVICES['banner']['url'] for _,u in self.h.st.links),10)
     def test_submit_once_no_manual_rerun(self):
-        self.h.st.session_state['tibyan_chat_input']='كم مكافأة طالب علوم الحاسب؟'
-        self.h.st.inputs[0]['on_submit'](); self.h.render()
+        self.h.st.session_state['tibyan_home_question']='كم مكافأة طالب علوم الحاسب؟'
+        self.h.st.click('home_form_submit'); self.h.render()
         self.assertEqual(len(self.h.st.session_state.tibyan_messages),2)
-        self.h.render(); self.assertEqual(len(self.h.st.session_state.tibyan_messages),2)
+        self.h.st.session_state['tibyan_chat_input']='رابط بنر'
+        self.h.st.inputs[0]['on_submit'](); self.h.render()
+        self.assertEqual(len(self.h.st.session_state.tibyan_messages),4)
+        self.h.render(); self.assertEqual(len(self.h.st.session_state.tibyan_messages),4)
         self.assertEqual(self.h.st.session_state.tibyan_view,'chat')
     def test_separate_sessions(self):
         other=test_ui_flow.UIFlowTests(); other.setUp()
