@@ -1,4 +1,4 @@
-/* Tibyan V10: one design system, no remote assets. University-inspired palette. */
+/* Tibyan — independent academic identity, local assets. */
 :root {
   --navy:#142D58; --blue:#227CA8; --sky:#37A9E0; --leaf:#8CC63F;
   --ink:#1D344C; --muted:#587086; --line:#DFE7EE; --paper:#fff; --surface:#F7F9FC;
@@ -106,7 +106,7 @@
 @media(max-width:420px){.hero h1{font-size:23px}.hero-mark{width:54px;height:54px}[data-testid="stChatMessage"]:has(.message-user){margin-inline-start:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
-/* V20 — readable bilingual typography; larger controls on all viewport sizes. */
+/* Readable bilingual typography; larger controls on all viewport sizes. */
 html {font-size:18px}
 .stApp, [data-testid="stSidebar"] {font-family: system-ui, "Segoe UI", Tahoma, Arial, sans-serif; line-height:1.65}
 :root {--muted:#465E73}
@@ -131,3 +131,24 @@ html {font-size:18px}
 .absence-status.denial {background:#fff0ef;color:#a32626;border-color:#eab4b4}
 @media(max-width:700px){html{font-size:17px}.hero h1{font-size:1.65rem}.page-intro h1{font-size:1.5rem}[data-testid="stMetricValue"]{font-size:1.4rem}.section-heading strong{font-size:1.12rem}}
 @media(max-width:420px){.hero h1{font-size:1.5rem}.brand-name{font-size:1.4rem}}
+
+/* Direct navigation: native browser anchors, no widget IDs or JS. */
+.portal-links {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:10px;align-items:stretch;width:100%;}
+.portal-sidebar {grid-template-columns:1fr;gap:9px;}
+.portal-link {display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:9px 14px;border:1px solid #D5E5F0;border-radius:12px;background:#fff;color:var(--navy)!important;text-decoration:none!important;font-size:.95rem;font-weight:650;line-height:1.5;text-align:center;overflow-wrap:anywhere;box-sizing:border-box;touch-action:manipulation;}
+.portal-link:hover {border-color:#8FC5E0;background:#EDF5FA;}
+.portal-link:focus-visible {outline:2px solid var(--blue);outline-offset:3px;}
+.portal-sidebar .portal-link {justify-content:space-between;background:#F6F9FC;min-height:48px;}
+.portal-link span {min-width:0;}
+.portal-link span[aria-hidden] {flex:none;}
+.brand img,.chat-title img {padding:0;border-radius:16px;}
+.hero-mark {width:90px;height:90px;}
+[data-testid="stButton"] button,[data-testid="stChatInput"] button {touch-action:manipulation;}
+@media(max-width:700px){
+  .block-container {padding-inline:1rem;padding-bottom:7rem;}
+  .hero-mark {width:68px;height:68px;}
+  .portal-links {grid-template-columns:1fr;}
+  .portal-link {min-height:48px;}
+  [data-testid="stButton"] button {min-height:48px;}
+  [data-testid="stChatInput"] textarea {font-size:17px;}
+}

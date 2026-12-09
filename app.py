@@ -1,4 +1,4 @@
-"""Tibyan V22 — conversation-first bilingual student experience."""
+"""Tibyan — bilingual academic student assistant."""
 import base64
 from html import escape
 from pathlib import Path
@@ -14,7 +14,7 @@ from src.university_links import SERVICES
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / 'assets'
 MARK = ASSETS / 'tibyan-mark.png'
-st.set_page_config(page_title='Tibyan | تبيان', page_icon=str(MARK), layout='wide', initial_sidebar_state='expanded')
+st.set_page_config(page_title='Tibyan | تبيان', page_icon=str(MARK), layout='wide', initial_sidebar_state='auto')
 st.markdown('<style>' + (ASSETS / 'style.css').read_text(encoding='utf-8') + '</style>', unsafe_allow_html=True)
 MARK_URI = 'data:image/png;base64,' + base64.b64encode(MARK.read_bytes()).decode('ascii')
 
@@ -127,13 +127,20 @@ def section(title, caption=''):
 
 
 def service_buttons(links, lang, in_sidebar=False):
-    """Native link buttons open official external destinations, never collect credentials."""
-    if not links:
-        return
-    slots = [st.container() for _ in links] if in_sidebar else st.columns(len(links))
-    for slot, link in zip(slots, links):
-        with slot:
-            st.link_button(f"{link[lang]}  ↗", link['url'], use_container_width=True)
+    """Direct browser links, independent of widget registration and reruns."""
+    allowed = {service['url'] for service in SERVICES.values()}
+    anchors = []
+    seen = set()
+    for link in links:
+        url = link.get('url')
+        if url not in allowed or url in seen:
+            continue
+        seen.add(url)
+        label = escape(link[lang])
+        anchors.append(f'<a class="portal-link" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer"><span>{label}</span><span aria-hidden="true">↗</span></a>')
+    if anchors:
+        layout = 'portal-links portal-sidebar' if in_sidebar else 'portal-links'
+        html(f'<div class="{layout}" dir="{"rtl" if lang=="ar" else "ltr"}">{"".join(anchors)}</div>')
 
 
 def sidebar():
@@ -156,9 +163,8 @@ def sidebar():
         service_buttons(list(SERVICES.values()), st.session_state.tibyan_language, in_sidebar=True)
         st.divider()
         if st.session_state.tibyan_messages:
-            st.download_button(tr('حفظ المحادثة', 'Save conversation'), data=transcript(), file_name='tibyan_chat.txt', mime='text/plain', use_container_width=True)
+            st.download_button(tr('حفظ المحادثة', 'Save conversation'), data=transcript(), file_name='tibyan_chat.txt', mime='text/plain', key='save_conversation', on_click='ignore', use_container_width=True)
         st.caption(tr('مشروع تعليمي مستقل · جامعة الباحة', 'Independent academic project · Al-Baha University'))
-        st.caption('Tibyan V22')
 
 
 def header():
@@ -427,6 +433,12 @@ elif st.session_state.tibyan_view == 'tools':
 else:
     home()
 html(f'<div class="note" dir="{direction()}">{tr("تبيان · مساعد أكاديمي مستقل · لا يتصل بحسابك الجامعي.","Tibyan · Independent academic assistant · No access to student accounts.")}</div>')
-if query := st.chat_input(tr('اكتب سؤالك هنا…', 'Type your question…'), max_chars=1000):
-    ask_question(query)
-    st.rerun()
+def submit_chat():
+    # Callbacks execute before the next render, so only one run is needed.
+    query = st.session_state.get('tibyan_chat_input')
+    if isinstance(query, str) and query.strip():
+        ask_question(query)
+
+
+st.chat_input(tr('اكتب سؤالك هنا…', 'Type your question…'), max_chars=1000,
+              key='tibyan_chat_input', on_submit=submit_chat)

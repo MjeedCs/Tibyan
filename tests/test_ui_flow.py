@@ -8,8 +8,23 @@ from unittest.mock import patch
 import sys
 import types
 from contextlib import nullcontext
+from html.parser import HTMLParser
 
 ROOT=Path(__file__).resolve().parents[1]
+
+class PortalParser(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.links=[]; self.current=None
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=='a' and attrs.get('class')=='portal-link':
+            self.current=['',attrs['href']]
+    def handle_data(self,data):
+        if self.current is not None: self.current[0]+=data
+    def handle_endtag(self,tag):
+        if tag=='a' and self.current is not None:
+            self.links.append(tuple(self.current)); self.current=None
+
 class Session(dict):
     __getattr__=dict.__getitem__
     __setattr__=dict.__setitem__
@@ -24,7 +39,10 @@ class FakeStreamlit(types.ModuleType):
         self.buttons={}; self.links=[]; self.content=[]; self.downloads=[]; self.inputs=[]
     def set_page_config(self,**kwargs): self.config=kwargs
     def cache_resource(self,fn): return fn
-    def markdown(self,s,**kwargs): self.content.append(s)
+    def markdown(self,s,**kwargs):
+        self.content.append(s)
+        if kwargs.get('unsafe_allow_html'):
+            parser=PortalParser(); parser.feed(s); self.links.extend(parser.links)
     def text(self,s,**kwargs): self.content.append(s)
     def caption(self,s,**kwargs): self.content.append(s)
     def divider(self): pass
@@ -46,7 +64,7 @@ class FakeStreamlit(types.ModuleType):
     def link_button(self,label,url,**kwargs): self.links.append((label,url))
     def download_button(self,label,**kwargs): self.downloads.append(kwargs)
     def chat_input(self,*args,**kwargs): self.inputs.append(kwargs); return None
-    def rerun(self): pass
+    def rerun(self): raise AssertionError("Unexpected manual rerun")
     def click(self,key):
         _,opts=self.buttons[key]
         assert not opts.get('disabled'),key
